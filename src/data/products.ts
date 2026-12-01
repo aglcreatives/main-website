@@ -1,4 +1,18 @@
 import { BOX_CATALOG_DEFINITIONS, LABELS_STICKERS_DEFINITIONS, RETAIL_ECOMMERCE_DEFINITIONS } from './catalog';
+import { CORRUGATED_BOX_PRODUCT_DETAIL } from './boxes/corrugatedBoxes';
+import { FOLDING_CARTON_PRODUCT_DETAIL } from './boxes/foldingCartons';
+import { MAILER_BOX_PRODUCT_DETAIL } from './boxes/mailerBoxes';
+import { ALL_ENRICHED_BOX_IMAGE_PATHS } from './boxes/boxImagePaths';
+import { RIGID_PRODUCT_DETAIL } from './boxes/rigidBoxes';
+
+const BOX_IMAGE_PATHS_BY_SLUG = ALL_ENRICHED_BOX_IMAGE_PATHS;
+
+const BOX_PRODUCT_DETAIL_BY_SLUG = {
+  ...RIGID_PRODUCT_DETAIL,
+  ...FOLDING_CARTON_PRODUCT_DETAIL,
+  ...MAILER_BOX_PRODUCT_DETAIL,
+  ...CORRUGATED_BOX_PRODUCT_DETAIL,
+};
 
 export type ProductCategory =
   | 'All'
@@ -188,6 +202,22 @@ const commonFoils: FoilOption[] = [
 
 const cartonMaterials: ProductMaterial[] = [
   {
+    id: 'sbs-250',
+    name: 'Light SBS',
+    gsm: '250 GSM',
+    swatchColor: '#FFFFFF',
+    multiplier: 0.88,
+    description: 'Lightweight whiteboard for small cartons and low fill weight.',
+  },
+  {
+    id: 'sbs-300',
+    name: 'Standard SBS',
+    gsm: '300 GSM',
+    swatchColor: '#FAFAFA',
+    multiplier: 0.94,
+    description: 'Everyday retail folding carton grade for most STE/RTE packs.',
+  },
+  {
     id: 'sbs-350',
     name: 'SBS Paperboard',
     gsm: '350 GSM',
@@ -196,23 +226,55 @@ const cartonMaterials: ProductMaterial[] = [
     description: 'Clean white paperboard for crisp retail print and fine finishing.',
   },
   {
+    id: 'sbs-400',
+    name: 'Heavy SBS / FBB',
+    gsm: '400 GSM',
+    swatchColor: '#F1F5F9',
+    multiplier: 1.12,
+    description: 'Stiffer board for heavier products, windows, and auto-lock bottoms.',
+  },
+  {
     id: 'kraft-320',
     name: 'Natural Kraft Board',
     gsm: '320 GSM',
     swatchColor: '#A9825A',
-    multiplier: 0.94,
+    multiplier: 0.96,
     description: 'Warm kraft surface for recyclable, understated packaging.',
+  },
+  {
+    id: 'sbs-450',
+    name: 'Extra Heavy FBB',
+    gsm: '450 GSM',
+    swatchColor: '#E2E8F0',
+    multiplier: 1.2,
+    description: 'Maximum stiffness for carriers, displays, and dense retail packs.',
   },
 ];
 
 const rigidMaterials: ProductMaterial[] = [
+  {
+    id: 'greyboard-1200',
+    name: 'Standard Greyboard',
+    gsm: '1200 GSM',
+    swatchColor: '#F1F5F9',
+    multiplier: 0.92,
+    description: 'Light-duty chipboard for shallow formats and compact gifts.',
+  },
   {
     id: 'greyboard-1400',
     name: 'Wrapped Greyboard',
     gsm: '1400 GSM',
     swatchColor: '#E5E7EB',
     multiplier: 1,
-    description: 'Thick chipboard core wrapped with printed or textured paper.',
+    description: 'The most common rigid core for retail gift and presentation boxes.',
+  },
+  {
+    id: 'greyboard-1570',
+    name: 'Reinforced Greyboard',
+    gsm: '1570 GSM',
+    swatchColor: '#D1D5DB',
+    multiplier: 1.1,
+    description: 'Added rigidity for medium-weight products and wider panels.',
   },
   {
     id: 'greyboard-1800',
@@ -220,7 +282,15 @@ const rigidMaterials: ProductMaterial[] = [
     gsm: '1800 GSM',
     swatchColor: '#CBD5E1',
     multiplier: 1.22,
-    description: 'Extra-sturdy board for luxury launches and gift sets.',
+    description: 'Extra-sturdy board for luxury launches and heavy inserts.',
+  },
+  {
+    id: 'greyboard-2000',
+    name: 'Heavy-Duty Greyboard',
+    gsm: '2000 GSM',
+    swatchColor: '#94A3B8',
+    multiplier: 1.35,
+    description: 'Maximum rigidity for large formats and dense product sets.',
   },
 ];
 
@@ -228,7 +298,7 @@ const corrugatedMaterials: ProductMaterial[] = [
   {
     id: 'e-flute-white',
     name: 'White E-Flute',
-    gsm: '1.6 mm',
+    gsm: '1.5–1.8 mm',
     swatchColor: '#FFFFFF',
     multiplier: 1,
     description: 'Fine corrugated flute for clean printing and compact shipping.',
@@ -236,10 +306,30 @@ const corrugatedMaterials: ProductMaterial[] = [
   {
     id: 'b-flute-kraft',
     name: 'Kraft B-Flute',
-    gsm: '3 mm',
+    gsm: '3.0 mm',
     swatchColor: '#A07855',
     multiplier: 1.08,
     description: 'Durable corrugated board for transit and warehouse handling.',
+  },
+  {
+    id: 'double-wall-eb',
+    name: 'Double Wall (EB)',
+    gsm: '5-ply composite',
+    swatchColor: '#D4D4D8',
+    multiplier: 1.28,
+    description: 'Extra compression strength for fragile or heavy DTC parcels.',
+  },
+];
+
+const mailerBoardMaterials: ProductMaterial[] = [
+  ...corrugatedMaterials,
+  {
+    id: 'rigid-mailer-500',
+    name: 'Stiff Mailer Board',
+    gsm: '500 GSM',
+    swatchColor: '#E7E5E4',
+    multiplier: 1.15,
+    description: 'Non-fluted board for slim rigid mailers and flat goods.',
   },
 ];
 
@@ -309,7 +399,7 @@ const materialByCategory: Partial<Record<Exclude<ProductCategory, 'All'>, Produc
   'Folding Cartons': cartonMaterials,
   'Rigid Boxes': rigidMaterials,
   'Corrugated Boxes': corrugatedMaterials,
-  'Mailer Boxes': corrugatedMaterials,
+  'Mailer Boxes': mailerBoardMaterials,
   'Specialty Boxes': cartonMaterials,
   'Display Boxes': corrugatedMaterials,
   'Food / Takeaway Boxes': cartonMaterials,
@@ -879,12 +969,30 @@ const seeds: ProductSeed[] = BOX_CATALOG_DEFINITIONS.flatMap((category) =>
     sku: `AGL-${categorySku(category.title)}-${String(index + 1).padStart(2, '0')}-2026`,
     name: `${product.title} Boxes`,
     category: category.title as Exclude<ProductCategory, 'All'>,
-    categoryTag: category.title,
+    categoryTag:
+      category.id === 'rigid-boxes'
+        ? `Rigid · ${product.title}`
+        : category.id === 'folding-cartons'
+          ? `Folding · ${product.title}`
+          : category.id === 'mailer-boxes'
+            ? `Mailer · ${product.title}`
+            : category.id === 'corrugated-boxes'
+              ? `Corrugated · ${product.title}`
+              : category.title,
     shortDescription: product.subtitle,
     structure: product.description,
     useCase: product.useCase,
     features: product.features,
-    imageAlt: `${product.title.toLowerCase()} custom packaging`,
+    imageAlt:
+      category.id === 'folding-cartons'
+        ? `${product.title.toLowerCase()} folding carton packaging`
+        : category.id === 'rigid-boxes'
+          ? `${product.title.toLowerCase()} rigid box packaging`
+          : category.id === 'mailer-boxes'
+            ? `${product.title.toLowerCase()} delivery mailer packaging`
+            : category.id === 'corrugated-boxes'
+              ? `${product.title.toLowerCase()} corrugated shipping box`
+              : `${product.title.toLowerCase()} custom packaging`,
   })),
 ).concat(LABELS_STICKERS_DEFINITIONS.flatMap((category, categoryIndex) =>
   category.subcategories.flatMap((subcategory, subcategoryIndex) =>
@@ -918,6 +1026,19 @@ const seeds: ProductSeed[] = BOX_CATALOG_DEFINITIONS.flatMap((category) =>
 ));
 
 const makeGallery = (seed: ProductSeed) => {
+  const photoUrls = BOX_IMAGE_PATHS_BY_SLUG[seed.slug];
+  const photoDetail = BOX_PRODUCT_DETAIL_BY_SLUG[seed.slug];
+  if (photoUrls?.length) {
+    return photoUrls.map((url, index) => ({
+      key: `${seed.slug}-photo-${index + 1}`,
+      url,
+      alt: `${seed.imageAlt} — view ${index + 1}`,
+      caption:
+        photoDetail?.galleryCaptions[index] ??
+        ['Exterior view', 'Opening angle', 'Material detail', 'Scale reference', 'Display context'][index] ??
+        'Product reference photo',
+    }));
+  }
   const researched = RESEARCHED_IMAGE_URLS[seed.name];
   if (researched) return researched.map((url, index) => ({ key: `${seed.slug}-source-${index + 1}`, url, alt: seed.imageAlt, caption: 'Verified product-source image' }));
   return [0, 1, 2, 3].map((viewIndex) => ({
@@ -935,6 +1056,7 @@ const makeGallery = (seed: ProductSeed) => {
 
 const makeProduct = (seed: ProductSeed, index: number): Product => {
   const category = categoryCopy[seed.category] ?? { leadTime: '5-10 Business Days', minQuantity: 500, substrates: ['Paper', 'Film', 'Corrugated Board'], finishes: ['Custom Print', 'Matte', 'Gloss'] };
+  const boxDetail = BOX_PRODUCT_DETAIL_BY_SLUG[seed.slug];
 
   return {
     id: seed.id,
@@ -951,14 +1073,17 @@ const makeProduct = (seed: ProductSeed, index: number): Product => {
     minQuantity: category.minQuantity,
     leadTime: category.leadTime,
     shortDescription: seed.shortDescription,
-    descriptionParagraphs: [
-      seed.structure,
-      seed.useCase,
-      'AGL Creatives can adapt the dieline, board grade, print coverage, coatings, foil, embossing, and insert system around your product dimensions and brand artwork.',
-    ],
-    mainImageUrl: (RESEARCHED_IMAGE_URLS[seed.name] ?? [makeProductImage(seed, 0)])[0],
+    descriptionParagraphs:
+      boxDetail?.descriptionParagraphs ?? [
+        seed.structure,
+        seed.useCase,
+        'AGL Creatives can adapt the dieline, board grade, print coverage, coatings, foil, embossing, and insert system around your product dimensions and brand artwork.',
+      ],
+    mainImageUrl:
+      BOX_IMAGE_PATHS_BY_SLUG[seed.slug]?.[0] ??
+      (RESEARCHED_IMAGE_URLS[seed.name] ?? [makeProductImage(seed, 0)])[0],
     galleryImages: makeGallery(seed),
-    keyFeatures: seed.features,
+    keyFeatures: boxDetail?.keyFeatures ?? seed.features,
     sizes: sizesByCategory[seed.category] ?? sizesByCategory['Corrugated Boxes']!,
     materials: materialByCategory[seed.category] ?? corrugatedMaterials,
     printingOptions: commonPrintingOptions,
@@ -971,42 +1096,44 @@ const makeProduct = (seed: ProductSeed, index: number): Product => {
       { quantity: 5000, discountPercent: 28 },
       { quantity: 10000, discountPercent: 36 },
     ],
-    specCards: [
-      {
-        iconName: 'Scissors',
-        title: 'Custom Dieline',
-        description: 'Cut, crease, and glue details are prepared around the selected structure.',
-      },
-      {
-        iconName: 'Printer',
-        title: 'Brand Printing',
-        description: 'CMYK and spot-color print options support consistent retail presentation.',
-      },
-      {
-        iconName: 'ShieldCheck',
-        title: 'Material Fit',
-        description: 'Board grade is selected for the product weight, handling, and finish needs.',
-      },
-      {
-        iconName: 'Sparkles',
-        title: 'Premium Finishing',
-        description: 'Foil, embossing, soft-touch, matte, and gloss effects can be specified.',
-      },
-    ],
-    faqs: [
-      {
-        question: `Can ${seed.name.toLowerCase()} be made to custom dimensions?`,
-        answer: 'Yes. Share your product size, fill weight, and packing method, and our team can prepare a custom dieline for review before production.',
-      },
-      {
-        question: 'Can you print my brand artwork on the packaging?',
-        answer: 'Yes. We support exterior printing, interior printing where the structure allows it, and common finishing options such as matte, gloss, foil, embossing, and spot UV.',
-      },
-      {
-        question: 'Can I review a sample before a full production run?',
-        answer: 'Yes. Physical mockups and pre-production samples can be arranged so the structure, fit, and print finish can be checked before volume production.',
-      },
-    ],
+    specCards:
+      boxDetail?.specCards ?? [
+        {
+          iconName: 'Scissors',
+          title: 'Custom Dieline',
+          description: 'Cut, crease, and glue details are prepared around the selected structure.',
+        },
+        {
+          iconName: 'Printer',
+          title: 'Brand Printing',
+          description: 'CMYK and spot-color print options support consistent retail presentation.',
+        },
+        {
+          iconName: 'ShieldCheck',
+          title: 'Material Fit',
+          description: 'Board grade is selected for the product weight, handling, and finish needs.',
+        },
+        {
+          iconName: 'Sparkles',
+          title: 'Premium Finishing',
+          description: 'Foil, embossing, soft-touch, matte, and gloss effects can be specified.',
+        },
+      ],
+    faqs:
+      boxDetail?.faqs ?? [
+        {
+          question: `Can ${seed.name.toLowerCase()} be made to custom dimensions?`,
+          answer: 'Yes. Share your product size, fill weight, and packing method, and our team can prepare a custom dieline for review before production.',
+        },
+        {
+          question: 'Can you print my brand artwork on the packaging?',
+          answer: 'Yes. We support exterior printing, interior printing where the structure allows it, and common finishing options such as matte, gloss, foil, embossing, and spot UV.',
+        },
+        {
+          question: 'Can I review a sample before a full production run?',
+          answer: 'Yes. Physical mockups and pre-production samples can be arranged so the structure, fit, and print finish can be checked before volume production.',
+        },
+      ],
     recommendedSubstrates: category.substrates,
     popularFinishes: category.finishes,
   };

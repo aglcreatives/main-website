@@ -7,15 +7,48 @@ import {
   catalogPath,
   findCatalogPath,
 } from "../data/catalog";
+import { boxCategoryListImage } from "../data/boxes/boxCategoryImages";
+import {
+  isLabelsStickersBranch,
+  labelCardListImage,
+} from "../data/labels/labelCardListImage";
+import { retailCategoryListImage } from "../data/retail/retailCategoryImages";
 import { PRODUCTS } from "../data/products";
 
-const SKELETON_CATALOG_ROOT_IDS = new Set([
-  "boxes",
-  "labels-stickers",
-  "retail-ecommerce-supplies",
-]);
-const usesImageSkeleton = (ancestors: CatalogNode[]) =>
-  SKELETON_CATALOG_ROOT_IDS.has(ancestors[0]?.id ?? "");
+const CatalogLoadingImage: React.FC<{
+  src: string;
+  alt: string;
+  className?: string;
+  fetchPriority?: "high" | "auto";
+}> = ({ src, alt, className = "", fetchPriority }) => {
+  const [loaded, setLoaded] = useState(false);
+  const [failed, setFailed] = useState(false);
+  return (
+    <div className="relative h-full w-full">
+      {!loaded && !failed && (
+        <div className="catalog-image-skeleton absolute inset-0" aria-hidden="true" />
+      )}
+      {failed ? (
+        <div
+          className="catalog-image-skeleton absolute inset-0"
+          role="img"
+          aria-label={alt}
+        />
+      ) : (
+        <img
+          src={src}
+          alt={alt}
+          referrerPolicy="no-referrer"
+          fetchPriority={fetchPriority}
+          loading={fetchPriority === "high" ? "eager" : "lazy"}
+          onLoad={() => setLoaded(true)}
+          onError={() => setFailed(true)}
+          className={`${className} ${loaded ? "opacity-100" : "opacity-0"} transition-opacity duration-500`}
+        />
+      )}
+    </div>
+  );
+};
 
 const Breadcrumbs: React.FC<{ ancestors: CatalogNode[] }> = ({ ancestors }) => (
   <nav
@@ -70,18 +103,12 @@ const CatalogHero: React.FC<{
   const image = root
     ? "/images/hero/sustainable-retail-studio.png"
     : node!.image;
-  const showSkeleton = !root && usesImageSkeleton(ancestors);
   return (
     <section
       className={`relative isolate overflow-hidden bg-[#0A1930] text-white ${root ? "min-h-[100svh]" : "min-h-[50svh]"}`}
     >
-      {showSkeleton ? (
-        <div
-          className="catalog-image-skeleton absolute inset-0 -z-20"
-          aria-hidden="true"
-        />
-      ) : (
-        <img
+      <div className="absolute inset-0 -z-20 opacity-55">
+        <CatalogLoadingImage
           src={image}
           alt={
             root
@@ -89,9 +116,9 @@ const CatalogHero: React.FC<{
               : `${node!.title} packaging`
           }
           fetchPriority={root ? "high" : "auto"}
-          className="absolute inset-0 -z-20 h-full w-full object-cover opacity-55"
+          className="h-full w-full object-cover"
         />
-      )}
+      </div>
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#081426]/90 via-[#081426]/65 to-[#081426]/25" />
       <div
         className={`relative mx-auto flex max-w-7xl items-end px-4 sm:px-6 lg:px-8 ${root ? "min-h-[100svh] pb-16 pt-36" : "min-h-[50svh] pb-14 pt-32"}`}
@@ -131,31 +158,39 @@ const CatalogCard: React.FC<{
   node: CatalogNode;
   path: string;
   viewMore?: boolean;
-  showSkeleton?: boolean;
-}> = ({ node, path, viewMore, showSkeleton = false }) => (
+  imageSrc?: string;
+  imageFit?: "cover" | "contain";
+  boxCategoryListing?: boolean;
+}> = ({ node, path, viewMore, imageSrc, imageFit = "cover", boxCategoryListing = false }) => {
+  const src = imageSrc ?? node.image;
+  const contain = !boxCategoryListing && imageFit === "contain";
+  return (
   <Link
     to={path}
-    className="group block overflow-hidden border border-[#0A1930]/15 bg-[#fffdf8] transition duration-300 hover:-translate-y-1 hover:border-[#d86f21]/60 hover:shadow-[0_14px_30px_rgba(10,25,48,0.12)]"
+    className={`group overflow-hidden border border-[#0A1930]/15 bg-[#fffdf8] transition duration-300 hover:-translate-y-1 hover:border-[#d86f21]/60 hover:shadow-[0_14px_30px_rgba(10,25,48,0.12)] ${boxCategoryListing ? "flex h-full flex-col" : "block"}`}
   >
-    <div className="relative h-48 overflow-hidden">
-      {showSkeleton ? (
-        <div
-          className="catalog-image-skeleton h-full w-full"
-          aria-label="Product image loading"
-          role="img"
-        />
-      ) : (
-        <img
-          src={node.image}
-          alt={
-            viewMore
-              ? `Explore all ${node.title} categories`
-              : `${node.title} packaging`
-          }
-          loading="lazy"
-          className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
-        />
-      )}
+    <div
+      className={`relative w-full overflow-hidden ${
+        boxCategoryListing
+          ? "aspect-[2/1]"
+          : contain
+            ? "h-48 bg-[#f2eee7]"
+            : "h-48"
+      }`}
+    >
+      <CatalogLoadingImage
+        src={src}
+        alt={
+          viewMore
+            ? `Explore all ${node.title} categories`
+            : `${node.title} packaging`
+        }
+        className={
+          contain
+            ? "h-full w-full object-contain object-center p-4 transition duration-500"
+            : "h-full w-full min-w-full object-cover object-center transition duration-500 group-hover:scale-105"
+        }
+      />
       {viewMore && (
         <div className="absolute inset-0 flex items-center justify-center bg-[#0A1930]/60 p-5 text-center">
           <span className="catalog-view-more-label font-heading text-3xl font-bold text-white drop-shadow-sm">
@@ -164,7 +199,7 @@ const CatalogCard: React.FC<{
         </div>
       )}
     </div>
-    <div className="p-5">
+    <div className={`p-5 ${boxCategoryListing ? "flex flex-1 flex-col" : ""}`}>
       <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#d86f21]">
         {viewMore ? "Full range" : node.subtitle}
       </p>
@@ -176,24 +211,41 @@ const CatalogCard: React.FC<{
           ? `Browse every ${node.title.toLowerCase()} category and format.`
           : node.description}
       </p>
-      <span className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-[#0A1930]">
+      <span
+        className={`inline-flex items-center gap-2 text-sm font-bold text-[#0A1930] ${boxCategoryListing ? "mt-auto pt-4" : "mt-4"}`}
+      >
         Explore{" "}
         <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
       </span>
     </div>
   </Link>
-);
+  );
+};
 
 const ProgressiveCards: React.FC<{
   nodes: CatalogNode[];
   ancestors: CatalogNode[];
   title: string;
-}> = ({ nodes, ancestors, title }) => {
-  const [visible, setVisible] = useState(5);
+  boxCategoryListing?: boolean;
+  labelCategoryListing?: boolean;
+  retailCategoryListing?: boolean;
+}> = ({
+  nodes,
+  ancestors,
+  title,
+  boxCategoryListing = false,
+  labelCategoryListing = false,
+  retailCategoryListing = false,
+}) => {
+  const showAllCards =
+    boxCategoryListing || labelCategoryListing || retailCategoryListing;
+  const [visible, setVisible] = useState(() =>
+    showAllCards ? nodes.length : 5,
+  );
   const sentinel = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    setVisible(5);
-  }, [nodes]);
+    setVisible(showAllCards ? nodes.length : 5);
+  }, [nodes, showAllCards]);
   useEffect(() => {
     const observer = new IntersectionObserver(
       ([entry]) => {
@@ -206,7 +258,6 @@ const ProgressiveCards: React.FC<{
     if (element) observer.observe(element);
     return () => observer.disconnect();
   }, [nodes.length]);
-  const showSkeleton = usesImageSkeleton(ancestors);
   return (
     <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
       <div className="mb-8">
@@ -215,13 +266,27 @@ const ProgressiveCards: React.FC<{
         </p>
         <h2 className="font-heading mt-2 text-4xl font-bold">{title}</h2>
       </div>
-      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <div
+        className={`grid gap-5 sm:grid-cols-2 lg:grid-cols-3 ${boxCategoryListing || retailCategoryListing ? "items-stretch" : ""}`}
+      >
         {nodes.slice(0, visible).map((child) => (
           <CatalogCard
             key={child.slug}
             node={child}
             path={catalogPath([...ancestors, child])}
-            showSkeleton={showSkeleton}
+            imageSrc={
+              boxCategoryListing && child.id
+                ? boxCategoryListImage(child.id)
+                : labelCategoryListing
+                  ? labelCardListImage(child, ancestors)
+                  : retailCategoryListing && child.slug
+                    ? retailCategoryListImage(child.slug)
+                    : undefined
+            }
+            imageFit="cover"
+            boxCategoryListing={
+              boxCategoryListing || labelCategoryListing || retailCategoryListing
+            }
           />
         ))}
       </div>
@@ -239,76 +304,147 @@ const ProgressiveCards: React.FC<{
 
 const LeafDetails: React.FC<{ node: CatalogNode }> = ({ node }) => {
   const product = PRODUCTS.find((candidate) => candidate.slug === node.slug);
+  const gallery = node.images?.length ? node.images : [{ key: "primary", url: node.image }];
+  const [activeIndex, setActiveIndex] = useState(0);
+  useEffect(() => {
+    setActiveIndex(0);
+  }, [node.slug]);
   return (
     <section className="bg-white">
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-        <div className="grid gap-12 lg:grid-cols-2">
-          <div>
+        {gallery.length > 0 && (
+          <div className="mb-12">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#d86f21]">
-              Product features
+              Product gallery
             </p>
-            <h2 className="font-heading mt-2 text-4xl font-bold">
-              Designed around your product.
-            </h2>
-            <div className="mt-7 space-y-4">
-              {node.features?.map((feature) => (
-                <p
-                  key={feature}
-                  className="flex gap-3 border-b border-[#0A1930]/10 pb-4 font-semibold"
-                >
-                  <Check className="h-5 w-5 shrink-0 text-[#d86f21]" />
-                  {feature}
-                </p>
-              ))}
+            <div className="relative mt-4 aspect-[16/10] max-h-[420px] w-full overflow-hidden border border-[#0A1930]/10 bg-[#f2eee7]">
+              <CatalogLoadingImage
+                src={gallery[activeIndex]?.url ?? node.image}
+                alt={`${node.title} packaging — view ${activeIndex + 1}`}
+                className="h-full w-full object-contain p-4"
+              />
+              {gallery.length > 1 && (
+                <>
+                  <button
+                    type="button"
+                    aria-label="Previous image"
+                    onClick={() =>
+                      setActiveIndex(
+                        (i) => (i - 1 + gallery.length) % gallery.length,
+                      )
+                    }
+                    className="absolute left-3 top-1/2 -translate-y-1/2 bg-[#0A1930]/75 px-3 py-2 text-sm font-bold text-white hover:bg-[#0A1930]"
+                  >
+                    ←
+                  </button>
+                  <button
+                    type="button"
+                    aria-label="Next image"
+                    onClick={() => setActiveIndex((i) => (i + 1) % gallery.length)}
+                    className="absolute right-3 top-1/2 -translate-y-1/2 bg-[#0A1930]/75 px-3 py-2 text-sm font-bold text-white hover:bg-[#0A1930]"
+                  >
+                    →
+                  </button>
+                  <span className="absolute bottom-3 right-3 bg-[#0A1930]/80 px-2 py-1 text-xs font-bold text-white">
+                    {activeIndex + 1} / {gallery.length}
+                  </span>
+                </>
+              )}
             </div>
-            <p className="mt-8 text-sm font-bold uppercase tracking-[0.14em] text-[#d86f21]">
-              Applications
-            </p>
-            <div className="mt-3 flex flex-wrap gap-2">
-              {node.applications?.map((application) => (
-                <span
-                  key={application}
-                  className="border border-[#0A1930]/15 bg-[#f2eee7] px-3 py-2 text-sm font-semibold"
-                >
-                  {application}
-                </span>
-              ))}
-            </div>
+            {gallery.length > 1 && (
+              <div className="mt-3 grid grid-cols-5 gap-2">
+                {gallery.map((item, index) => (
+                  <button
+                    key={item.key}
+                    type="button"
+                    onClick={() => setActiveIndex(index)}
+                    className={`relative aspect-square overflow-hidden border-2 ${index === activeIndex ? "border-[#d86f21]" : "border-transparent"}`}
+                  >
+                    <CatalogLoadingImage
+                      src={item.url}
+                      alt=""
+                      className="h-full w-full object-contain bg-[#f2eee7] p-1"
+                    />
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
-          <div>
+        )}
+        <div className="max-w-4xl">
+          <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#d86f21]">
+            Product features
+          </p>
+          <h2 className="font-heading mt-2 text-4xl font-bold">
+            Designed around your product.
+          </h2>
+          <div className="mt-7 space-y-4">
+            {node.features?.map((feature) => (
+              <p
+                key={feature}
+                className="flex gap-3 border-b border-[#0A1930]/10 pb-4 font-semibold"
+              >
+                <Check className="h-5 w-5 shrink-0 text-[#d86f21]" />
+                {feature}
+              </p>
+            ))}
+          </div>
+          <p className="mt-10 text-sm font-bold uppercase tracking-[0.14em] text-[#d86f21]">
+            Applications
+          </p>
+          <div className="mt-3 flex flex-wrap gap-2">
+            {node.applications?.map((application) => (
+              <span
+                key={application}
+                className="border border-[#0A1930]/15 bg-[#f2eee7] px-3 py-2 text-sm font-semibold"
+              >
+                {application}
+              </span>
+            ))}
+          </div>
+          <div className="mt-14 border-t border-[#0A1930]/10 pt-12">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#d86f21]">
               Specifications
             </p>
             <h2 className="font-heading mt-2 text-4xl font-bold">
               Made to specification.
             </h2>
-            <dl className="mt-7 divide-y divide-[#0A1930]/10 border-y border-[#0A1930]/10">
-              {node.specifications?.map(({ label, value }) => (
-                <div
-                  key={label}
-                  className="grid grid-cols-[minmax(110px,.6fr)_1.4fr] gap-4 py-4 text-sm"
-                >
-                  <dt className="font-bold">{label}</dt>
-                  <dd className="text-[#0A1930]/70">{value}</dd>
-                </div>
-              ))}
-            </dl>
-            <div className="mt-8 flex flex-wrap gap-3">
-              {product && (
-                <Link
-                  to={`/product/${product.slug}`}
-                  className="inline-flex items-center gap-2 bg-[#0A1930] px-6 py-3 font-bold text-white hover:bg-[#12295A]"
-                >
-                  View product details <ArrowRight className="h-4 w-4" />
-                </Link>
-              )}
+            <table className="mt-8 w-full border-collapse text-left text-sm">
+              <tbody>
+                {node.specifications?.map(({ label, value }) => (
+                  <tr
+                    key={label}
+                    className="border-b border-[#0A1930]/10 last:border-b-0"
+                  >
+                    <th
+                      scope="row"
+                      className="w-[38%] py-4 pr-6 align-top font-bold text-[#0A1930]"
+                    >
+                      {label}
+                    </th>
+                    <td className="py-4 align-top text-[#0A1930]/75">
+                      {value}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <div className="mt-10 flex flex-wrap gap-3">
+            {product && (
               <Link
-                to="/request-quote"
-                className="inline-flex items-center gap-2 bg-[#FF9933] px-6 py-3 font-bold text-[#0A1930] hover:bg-[#FFB35C]"
+                to={`/product/${product.slug}`}
+                className="inline-flex items-center gap-2 bg-[#0A1930] px-6 py-3 font-bold text-white hover:bg-[#12295A]"
               >
-                Request a quote <ArrowRight className="h-4 w-4" />
+                View product details <ArrowRight className="h-4 w-4" />
               </Link>
-            </div>
+            )}
+            <Link
+              to="/request-quote"
+              className="inline-flex items-center gap-2 bg-[#FF9933] px-6 py-3 font-bold text-[#0A1930] hover:bg-[#FFB35C]"
+            >
+              Request a quote <ArrowRight className="h-4 w-4" />
+            </Link>
           </div>
         </div>
       </div>
@@ -351,12 +487,13 @@ export const CatalogIndexPage: React.FC = () => (
                   {family.description}
                 </p>
               </div>
-              <img
-                src={family.image}
-                alt={`${family.title} packaging`}
-                loading="lazy"
-                className="h-72 w-full object-cover sm:h-96"
-              />
+              <div className="h-72 w-full sm:h-96">
+                <CatalogLoadingImage
+                  src={family.image}
+                  alt={`${family.title} packaging`}
+                  className="h-full w-full object-cover"
+                />
+              </div>
             </div>
             <div className="mt-9">
               <h3 className="font-heading text-2xl font-bold">
@@ -368,14 +505,12 @@ export const CatalogIndexPage: React.FC = () => (
                     key={child.slug}
                     node={child}
                     path={catalogPath([family])}
-                    showSkeleton={usesImageSkeleton([family])}
                   />
                 ))}
                 <CatalogCard
                   node={family}
                   path={catalogPath([family])}
                   viewMore
-                  showSkeleton={usesImageSkeleton([family])}
                 />
               </div>
             </div>
@@ -399,6 +534,11 @@ export const CatalogNodePage: React.FC = () => {
           nodes={node.children}
           ancestors={ancestors}
           title={`Available ${node.title} Categories`}
+          boxCategoryListing={node.slug === "boxes"}
+          labelCategoryListing={
+            node.slug === "labels-stickers" || isLabelsStickersBranch(ancestors)
+          }
+          retailCategoryListing={node.slug === "retail-ecommerce-supplies"}
         />
       ) : (
         <LeafDetails node={node} />

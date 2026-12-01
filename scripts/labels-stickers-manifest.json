@@ -1,0 +1,2322 @@
+{
+  "generatedAt": "2026-12-01T18:22:45.843Z",
+  "counts": {
+    "subcategories": 55,
+    "products": 202
+  },
+  "entries": [
+    {
+      "kind": "subcategory",
+      "slug": "roll-labels",
+      "storageKey": "adhesive-labels-pressure-sensitive-labels/roll-labels",
+      "title": "Roll Labels",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Roll Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-roll-labels-continuous-roll-labels",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-roll-labels-continuous-roll-labels",
+      "title": "Continuous Roll Labels",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Roll Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-roll-labels-individual-die-cut-roll-labels",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-roll-labels-individual-die-cut-roll-labels",
+      "title": "Individual Die-Cut Roll Labels",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Roll Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-roll-labels-butt-cut-roll-labels",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-roll-labels-butt-cut-roll-labels",
+      "title": "Butt-Cut Roll Labels",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Roll Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-roll-labels-kiss-cut-roll-labels",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-roll-labels-kiss-cut-roll-labels",
+      "title": "Kiss-Cut Roll Labels",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Roll Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "sheet-labels",
+      "storageKey": "adhesive-labels-pressure-sensitive-labels/sheet-labels",
+      "title": "Sheet Labels",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Sheet Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-sheet-labels-a4-sheet-labels",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-sheet-labels-a4-sheet-labels",
+      "title": "A4 Sheet Labels",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Sheet Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-sheet-labels-a3-sheet-labels",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-sheet-labels-a3-sheet-labels",
+      "title": "A3 Sheet Labels",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Sheet Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-sheet-labels-letter-sheet-labels",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-sheet-labels-letter-sheet-labels",
+      "title": "Letter Sheet Labels",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Sheet Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-sheet-labels-custom-sheet-labels",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-sheet-labels-custom-sheet-labels",
+      "title": "Custom Sheet Labels",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Sheet Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "front-labels",
+      "storageKey": "adhesive-labels-pressure-sensitive-labels/front-labels",
+      "title": "Front Labels",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Front Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-front-labels-product-front-label",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-front-labels-product-front-label",
+      "title": "Product Front Label",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Front Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-front-labels-brand-label",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-front-labels-brand-label",
+      "title": "Brand Label",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Front Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-front-labels-promotional-front-label",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-front-labels-promotional-front-label",
+      "title": "Promotional Front Label",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Front Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "back-labels",
+      "storageKey": "adhesive-labels-pressure-sensitive-labels/back-labels",
+      "title": "Back Labels",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Back Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-back-labels-information-label",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-back-labels-information-label",
+      "title": "Information Label",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Back Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-back-labels-ingredient-label",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-back-labels-ingredient-label",
+      "title": "Ingredient Label",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Back Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-back-labels-regulatory-label",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-back-labels-regulatory-label",
+      "title": "Regulatory Label",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Back Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "wrap-around-labels",
+      "storageKey": "adhesive-labels-pressure-sensitive-labels/wrap-around-labels",
+      "title": "Wrap-Around Labels",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Wrap-Around Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-wrap-around-labels-full-wrap-label",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-wrap-around-labels-full-wrap-label",
+      "title": "Full Wrap Label",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Wrap-Around Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-wrap-around-labels-partial-wrap-label",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-wrap-around-labels-partial-wrap-label",
+      "title": "Partial Wrap Label",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Wrap-Around Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-wrap-around-labels-bopp-wrap-around-label",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-wrap-around-labels-bopp-wrap-around-label",
+      "title": "BOPP Wrap-Around Label",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Wrap-Around Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "multi-panel-labels",
+      "storageKey": "adhesive-labels-pressure-sensitive-labels/multi-panel-labels",
+      "title": "Multi-Panel Labels",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Multi-Panel Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-multi-panel-labels-front-and-back-label",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-multi-panel-labels-front-and-back-label",
+      "title": "Front & Back Label",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Multi-Panel Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-multi-panel-labels-fold-out-label",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-multi-panel-labels-fold-out-label",
+      "title": "Fold-Out Label",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Multi-Panel Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-multi-panel-labels-booklet-label",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-multi-panel-labels-booklet-label",
+      "title": "Booklet Label",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Multi-Panel Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-multi-panel-labels-extended-content-label",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-multi-panel-labels-extended-content-label",
+      "title": "Extended Content Label",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Multi-Panel Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "linerless-labels",
+      "storageKey": "adhesive-labels-pressure-sensitive-labels/linerless-labels",
+      "title": "Linerless Labels",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Linerless Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-linerless-labels-standard-linerless-label",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-linerless-labels-standard-linerless-label",
+      "title": "Standard Linerless Label",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Linerless Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-linerless-labels-wrap-around-linerless-label",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-linerless-labels-wrap-around-linerless-label",
+      "title": "Wrap-Around Linerless Label",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Linerless Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-adhesive-labels-pressure-sensitive-labels-linerless-labels-adhesive-linerless-label",
+      "storageKey": "labels-stickers-adhesive-labels-pressure-sensitive-labels-linerless-labels-adhesive-linerless-label",
+      "title": "Adhesive Linerless Label",
+      "categoryTitle": "Adhesive Labels / Pressure-Sensitive Labels",
+      "categorySlug": "adhesive-labels-pressure-sensitive-labels",
+      "subcategoryTitle": "Linerless Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "shape-based-stickers",
+      "storageKey": "sticker-labels/shape-based-stickers",
+      "title": "Shape-Based Stickers",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Shape-Based Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-shape-based-stickers-round-sticker",
+      "storageKey": "labels-stickers-sticker-labels-shape-based-stickers-round-sticker",
+      "title": "Round Sticker",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Shape-Based Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-shape-based-stickers-square-sticker",
+      "storageKey": "labels-stickers-sticker-labels-shape-based-stickers-square-sticker",
+      "title": "Square Sticker",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Shape-Based Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-shape-based-stickers-rectangle-sticker",
+      "storageKey": "labels-stickers-sticker-labels-shape-based-stickers-rectangle-sticker",
+      "title": "Rectangle Sticker",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Shape-Based Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-shape-based-stickers-oval-sticker",
+      "storageKey": "labels-stickers-sticker-labels-shape-based-stickers-oval-sticker",
+      "title": "Oval Sticker",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Shape-Based Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-shape-based-stickers-circle-sticker",
+      "storageKey": "labels-stickers-sticker-labels-shape-based-stickers-circle-sticker",
+      "title": "Circle Sticker",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Shape-Based Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-shape-based-stickers-custom-shape-sticker",
+      "storageKey": "labels-stickers-sticker-labels-shape-based-stickers-custom-shape-sticker",
+      "title": "Custom Shape Sticker",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Shape-Based Stickers"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "die-cut-stickers",
+      "storageKey": "sticker-labels/die-cut-stickers",
+      "title": "Die-Cut Stickers",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Die-Cut Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-die-cut-stickers-individual-die-cut",
+      "storageKey": "labels-stickers-sticker-labels-die-cut-stickers-individual-die-cut",
+      "title": "Individual Die-Cut",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Die-Cut Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-die-cut-stickers-kiss-cut-sticker",
+      "storageKey": "labels-stickers-sticker-labels-die-cut-stickers-kiss-cut-sticker",
+      "title": "Kiss-Cut Sticker",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Die-Cut Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-die-cut-stickers-full-cut-sticker",
+      "storageKey": "labels-stickers-sticker-labels-die-cut-stickers-full-cut-sticker",
+      "title": "Full-Cut Sticker",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Die-Cut Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-die-cut-stickers-custom-die-cut",
+      "storageKey": "labels-stickers-sticker-labels-die-cut-stickers-custom-die-cut",
+      "title": "Custom Die-Cut",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Die-Cut Stickers"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "clear-stickers",
+      "storageKey": "sticker-labels/clear-stickers",
+      "title": "Clear Stickers",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Clear Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-clear-stickers-transparent-sticker",
+      "storageKey": "labels-stickers-sticker-labels-clear-stickers-transparent-sticker",
+      "title": "Transparent Sticker",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Clear Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-clear-stickers-clear-vinyl-sticker",
+      "storageKey": "labels-stickers-sticker-labels-clear-stickers-clear-vinyl-sticker",
+      "title": "Clear Vinyl Sticker",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Clear Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-clear-stickers-clear-bopp-sticker",
+      "storageKey": "labels-stickers-sticker-labels-clear-stickers-clear-bopp-sticker",
+      "title": "Clear BOPP Sticker",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Clear Stickers"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "vinyl-stickers",
+      "storageKey": "sticker-labels/vinyl-stickers",
+      "title": "Vinyl Stickers",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Vinyl Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-vinyl-stickers-gloss-vinyl",
+      "storageKey": "labels-stickers-sticker-labels-vinyl-stickers-gloss-vinyl",
+      "title": "Gloss Vinyl",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Vinyl Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-vinyl-stickers-matte-vinyl",
+      "storageKey": "labels-stickers-sticker-labels-vinyl-stickers-matte-vinyl",
+      "title": "Matte Vinyl",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Vinyl Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-vinyl-stickers-clear-vinyl",
+      "storageKey": "labels-stickers-sticker-labels-vinyl-stickers-clear-vinyl",
+      "title": "Clear Vinyl",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Vinyl Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-vinyl-stickers-outdoor-vinyl",
+      "storageKey": "labels-stickers-sticker-labels-vinyl-stickers-outdoor-vinyl",
+      "title": "Outdoor Vinyl",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Vinyl Stickers"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "paper-stickers",
+      "storageKey": "sticker-labels/paper-stickers",
+      "title": "Paper Stickers",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Paper Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-paper-stickers-gloss-paper",
+      "storageKey": "labels-stickers-sticker-labels-paper-stickers-gloss-paper",
+      "title": "Gloss Paper",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Paper Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-paper-stickers-matte-paper",
+      "storageKey": "labels-stickers-sticker-labels-paper-stickers-matte-paper",
+      "title": "Matte Paper",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Paper Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-paper-stickers-kraft-paper",
+      "storageKey": "labels-stickers-sticker-labels-paper-stickers-kraft-paper",
+      "title": "Kraft Paper",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Paper Stickers"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "specialty-stickers",
+      "storageKey": "sticker-labels/specialty-stickers",
+      "title": "Specialty Stickers",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Specialty Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-specialty-stickers-holographic-sticker",
+      "storageKey": "labels-stickers-sticker-labels-specialty-stickers-holographic-sticker",
+      "title": "Holographic Sticker",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Specialty Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-specialty-stickers-metallic-sticker",
+      "storageKey": "labels-stickers-sticker-labels-specialty-stickers-metallic-sticker",
+      "title": "Metallic Sticker",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Specialty Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-specialty-stickers-glitter-sticker",
+      "storageKey": "labels-stickers-sticker-labels-specialty-stickers-glitter-sticker",
+      "title": "Glitter Sticker",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Specialty Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-specialty-stickers-foil-sticker",
+      "storageKey": "labels-stickers-sticker-labels-specialty-stickers-foil-sticker",
+      "title": "Foil Sticker",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Specialty Stickers"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sticker-labels-specialty-stickers-reflective-sticker",
+      "storageKey": "labels-stickers-sticker-labels-specialty-stickers-reflective-sticker",
+      "title": "Reflective Sticker",
+      "categoryTitle": "Sticker Labels",
+      "categorySlug": "sticker-labels",
+      "subcategoryTitle": "Specialty Stickers"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "shrink-sleeves",
+      "storageKey": "sleeve-labels/shrink-sleeves",
+      "title": "Shrink Sleeves",
+      "categoryTitle": "Sleeve Labels",
+      "categorySlug": "sleeve-labels",
+      "subcategoryTitle": "Shrink Sleeves"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sleeve-labels-shrink-sleeves-full-body-shrink-sleeve",
+      "storageKey": "labels-stickers-sleeve-labels-shrink-sleeves-full-body-shrink-sleeve",
+      "title": "Full-Body Shrink Sleeve",
+      "categoryTitle": "Sleeve Labels",
+      "categorySlug": "sleeve-labels",
+      "subcategoryTitle": "Shrink Sleeves"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sleeve-labels-shrink-sleeves-partial-shrink-sleeve",
+      "storageKey": "labels-stickers-sleeve-labels-shrink-sleeves-partial-shrink-sleeve",
+      "title": "Partial Shrink Sleeve",
+      "categoryTitle": "Sleeve Labels",
+      "categorySlug": "sleeve-labels",
+      "subcategoryTitle": "Shrink Sleeves"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sleeve-labels-shrink-sleeves-neck-shrink-sleeve",
+      "storageKey": "labels-stickers-sleeve-labels-shrink-sleeves-neck-shrink-sleeve",
+      "title": "Neck Shrink Sleeve",
+      "categoryTitle": "Sleeve Labels",
+      "categorySlug": "sleeve-labels",
+      "subcategoryTitle": "Shrink Sleeves"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sleeve-labels-shrink-sleeves-tamper-evident-shrink-sleeve",
+      "storageKey": "labels-stickers-sleeve-labels-shrink-sleeves-tamper-evident-shrink-sleeve",
+      "title": "Tamper-Evident Shrink Sleeve",
+      "categoryTitle": "Sleeve Labels",
+      "categorySlug": "sleeve-labels",
+      "subcategoryTitle": "Shrink Sleeves"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sleeve-labels-shrink-sleeves-multi-pack-shrink-sleeve",
+      "storageKey": "labels-stickers-sleeve-labels-shrink-sleeves-multi-pack-shrink-sleeve",
+      "title": "Multi-Pack Shrink Sleeve",
+      "categoryTitle": "Sleeve Labels",
+      "categorySlug": "sleeve-labels",
+      "subcategoryTitle": "Shrink Sleeves"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "stretch-sleeves",
+      "storageKey": "sleeve-labels/stretch-sleeves",
+      "title": "Stretch Sleeves",
+      "categoryTitle": "Sleeve Labels",
+      "categorySlug": "sleeve-labels",
+      "subcategoryTitle": "Stretch Sleeves"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sleeve-labels-stretch-sleeves-full-body-stretch-sleeve",
+      "storageKey": "labels-stickers-sleeve-labels-stretch-sleeves-full-body-stretch-sleeve",
+      "title": "Full-Body Stretch Sleeve",
+      "categoryTitle": "Sleeve Labels",
+      "categorySlug": "sleeve-labels",
+      "subcategoryTitle": "Stretch Sleeves"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sleeve-labels-stretch-sleeves-partial-stretch-sleeve",
+      "storageKey": "labels-stickers-sleeve-labels-stretch-sleeves-partial-stretch-sleeve",
+      "title": "Partial Stretch Sleeve",
+      "categoryTitle": "Sleeve Labels",
+      "categorySlug": "sleeve-labels",
+      "subcategoryTitle": "Stretch Sleeves"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sleeve-labels-stretch-sleeves-multi-pack-stretch-sleeve",
+      "storageKey": "labels-stickers-sleeve-labels-stretch-sleeves-multi-pack-stretch-sleeve",
+      "title": "Multi-Pack Stretch Sleeve",
+      "categoryTitle": "Sleeve Labels",
+      "categorySlug": "sleeve-labels",
+      "subcategoryTitle": "Stretch Sleeves"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "roll-on-shrink-sleeves",
+      "storageKey": "sleeve-labels/roll-on-shrink-sleeves",
+      "title": "Roll-On Shrink Sleeves",
+      "categoryTitle": "Sleeve Labels",
+      "categorySlug": "sleeve-labels",
+      "subcategoryTitle": "Roll-On Shrink Sleeves"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sleeve-labels-roll-on-shrink-sleeves-seamless-sleeve",
+      "storageKey": "labels-stickers-sleeve-labels-roll-on-shrink-sleeves-seamless-sleeve",
+      "title": "Seamless Sleeve",
+      "categoryTitle": "Sleeve Labels",
+      "categorySlug": "sleeve-labels",
+      "subcategoryTitle": "Roll-On Shrink Sleeves"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-sleeve-labels-roll-on-shrink-sleeves-seamed-sleeve",
+      "storageKey": "labels-stickers-sleeve-labels-roll-on-shrink-sleeves-seamed-sleeve",
+      "title": "Seamed Sleeve",
+      "categoryTitle": "Sleeve Labels",
+      "categorySlug": "sleeve-labels",
+      "subcategoryTitle": "Roll-On Shrink Sleeves"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "injection-in-mold-labels",
+      "storageKey": "in-mold-labels/injection-in-mold-labels",
+      "title": "Injection In-Mold Labels",
+      "categoryTitle": "In-Mold Labels",
+      "categorySlug": "in-mold-labels",
+      "subcategoryTitle": "Injection In-Mold Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-in-mold-labels-injection-in-mold-labels-iml-container-label",
+      "storageKey": "labels-stickers-in-mold-labels-injection-in-mold-labels-iml-container-label",
+      "title": "IML Container Label",
+      "categoryTitle": "In-Mold Labels",
+      "categorySlug": "in-mold-labels",
+      "subcategoryTitle": "Injection In-Mold Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-in-mold-labels-injection-in-mold-labels-iml-lid-label",
+      "storageKey": "labels-stickers-in-mold-labels-injection-in-mold-labels-iml-lid-label",
+      "title": "IML Lid Label",
+      "categoryTitle": "In-Mold Labels",
+      "categorySlug": "in-mold-labels",
+      "subcategoryTitle": "Injection In-Mold Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-in-mold-labels-injection-in-mold-labels-iml-cup-label",
+      "storageKey": "labels-stickers-in-mold-labels-injection-in-mold-labels-iml-cup-label",
+      "title": "IML Cup Label",
+      "categoryTitle": "In-Mold Labels",
+      "categorySlug": "in-mold-labels",
+      "subcategoryTitle": "Injection In-Mold Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "blow-mold-in-mold-labels",
+      "storageKey": "in-mold-labels/blow-mold-in-mold-labels",
+      "title": "Blow-Mold In-Mold Labels",
+      "categoryTitle": "In-Mold Labels",
+      "categorySlug": "in-mold-labels",
+      "subcategoryTitle": "Blow-Mold In-Mold Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-in-mold-labels-blow-mold-in-mold-labels-bottle-iml",
+      "storageKey": "labels-stickers-in-mold-labels-blow-mold-in-mold-labels-bottle-iml",
+      "title": "Bottle IML",
+      "categoryTitle": "In-Mold Labels",
+      "categorySlug": "in-mold-labels",
+      "subcategoryTitle": "Blow-Mold In-Mold Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-in-mold-labels-blow-mold-in-mold-labels-container-iml",
+      "storageKey": "labels-stickers-in-mold-labels-blow-mold-in-mold-labels-container-iml",
+      "title": "Container IML",
+      "categoryTitle": "In-Mold Labels",
+      "categorySlug": "in-mold-labels",
+      "subcategoryTitle": "Blow-Mold In-Mold Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "thermoform-in-mold-labels",
+      "storageKey": "in-mold-labels/thermoform-in-mold-labels",
+      "title": "Thermoform In-Mold Labels",
+      "categoryTitle": "In-Mold Labels",
+      "categorySlug": "in-mold-labels",
+      "subcategoryTitle": "Thermoform In-Mold Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-in-mold-labels-thermoform-in-mold-labels-tray-iml",
+      "storageKey": "labels-stickers-in-mold-labels-thermoform-in-mold-labels-tray-iml",
+      "title": "Tray IML",
+      "categoryTitle": "In-Mold Labels",
+      "categorySlug": "in-mold-labels",
+      "subcategoryTitle": "Thermoform In-Mold Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-in-mold-labels-thermoform-in-mold-labels-cup-iml",
+      "storageKey": "labels-stickers-in-mold-labels-thermoform-in-mold-labels-cup-iml",
+      "title": "Cup IML",
+      "categoryTitle": "In-Mold Labels",
+      "categorySlug": "in-mold-labels",
+      "subcategoryTitle": "Thermoform In-Mold Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-in-mold-labels-thermoform-in-mold-labels-container-iml",
+      "storageKey": "labels-stickers-in-mold-labels-thermoform-in-mold-labels-container-iml",
+      "title": "Container IML",
+      "categoryTitle": "In-Mold Labels",
+      "categorySlug": "in-mold-labels",
+      "subcategoryTitle": "Thermoform In-Mold Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "wet-glue-labels",
+      "storageKey": "glue-applied-labels/wet-glue-labels",
+      "title": "Wet-Glue Labels",
+      "categoryTitle": "Glue-Applied Labels",
+      "categorySlug": "glue-applied-labels",
+      "subcategoryTitle": "Wet-Glue Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-glue-applied-labels-wet-glue-labels-paper-wet-glue-label",
+      "storageKey": "labels-stickers-glue-applied-labels-wet-glue-labels-paper-wet-glue-label",
+      "title": "Paper Wet-Glue Label",
+      "categoryTitle": "Glue-Applied Labels",
+      "categorySlug": "glue-applied-labels",
+      "subcategoryTitle": "Wet-Glue Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-glue-applied-labels-wet-glue-labels-film-wet-glue-label",
+      "storageKey": "labels-stickers-glue-applied-labels-wet-glue-labels-film-wet-glue-label",
+      "title": "Film Wet-Glue Label",
+      "categoryTitle": "Glue-Applied Labels",
+      "categorySlug": "glue-applied-labels",
+      "subcategoryTitle": "Wet-Glue Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-glue-applied-labels-wet-glue-labels-wrap-around-wet-glue-label",
+      "storageKey": "labels-stickers-glue-applied-labels-wet-glue-labels-wrap-around-wet-glue-label",
+      "title": "Wrap-Around Wet-Glue Label",
+      "categoryTitle": "Glue-Applied Labels",
+      "categorySlug": "glue-applied-labels",
+      "subcategoryTitle": "Wet-Glue Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "hot-melt-glue-labels",
+      "storageKey": "glue-applied-labels/hot-melt-glue-labels",
+      "title": "Hot-Melt Glue Labels",
+      "categoryTitle": "Glue-Applied Labels",
+      "categorySlug": "glue-applied-labels",
+      "subcategoryTitle": "Hot-Melt Glue Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-glue-applied-labels-hot-melt-glue-labels-wrap-around-hot-melt-label",
+      "storageKey": "labels-stickers-glue-applied-labels-hot-melt-glue-labels-wrap-around-hot-melt-label",
+      "title": "Wrap-Around Hot-Melt Label",
+      "categoryTitle": "Glue-Applied Labels",
+      "categorySlug": "glue-applied-labels",
+      "subcategoryTitle": "Hot-Melt Glue Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-glue-applied-labels-hot-melt-glue-labels-pressure-sensitive-hot-melt-label",
+      "storageKey": "labels-stickers-glue-applied-labels-hot-melt-glue-labels-pressure-sensitive-hot-melt-label",
+      "title": "Pressure-Sensitive Hot-Melt Label",
+      "categoryTitle": "Glue-Applied Labels",
+      "categorySlug": "glue-applied-labels",
+      "subcategoryTitle": "Hot-Melt Glue Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "dry-gum-labels",
+      "storageKey": "glue-applied-labels/dry-gum-labels",
+      "title": "Dry-Gum Labels",
+      "categoryTitle": "Glue-Applied Labels",
+      "categorySlug": "glue-applied-labels",
+      "subcategoryTitle": "Dry-Gum Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-glue-applied-labels-dry-gum-labels-paper-dry-gum-label",
+      "storageKey": "labels-stickers-glue-applied-labels-dry-gum-labels-paper-dry-gum-label",
+      "title": "Paper Dry-Gum Label",
+      "categoryTitle": "Glue-Applied Labels",
+      "categorySlug": "glue-applied-labels",
+      "subcategoryTitle": "Dry-Gum Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-glue-applied-labels-dry-gum-labels-film-dry-gum-label",
+      "storageKey": "labels-stickers-glue-applied-labels-dry-gum-labels-film-dry-gum-label",
+      "title": "Film Dry-Gum Label",
+      "categoryTitle": "Glue-Applied Labels",
+      "categorySlug": "glue-applied-labels",
+      "subcategoryTitle": "Dry-Gum Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "barcode-labels",
+      "storageKey": "functional-labels/barcode-labels",
+      "title": "Barcode Labels",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Barcode Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-functional-labels-barcode-labels-upc-label",
+      "storageKey": "labels-stickers-functional-labels-barcode-labels-upc-label",
+      "title": "UPC Label",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Barcode Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-functional-labels-barcode-labels-ean-label",
+      "storageKey": "labels-stickers-functional-labels-barcode-labels-ean-label",
+      "title": "EAN Label",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Barcode Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-functional-labels-barcode-labels-code-128-label",
+      "storageKey": "labels-stickers-functional-labels-barcode-labels-code-128-label",
+      "title": "Code 128 Label",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Barcode Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-functional-labels-barcode-labels-qr-code-label",
+      "storageKey": "labels-stickers-functional-labels-barcode-labels-qr-code-label",
+      "title": "QR Code Label",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Barcode Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "shipping-labels",
+      "storageKey": "functional-labels/shipping-labels",
+      "title": "Shipping Labels",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Shipping Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-functional-labels-shipping-labels-address-label",
+      "storageKey": "labels-stickers-functional-labels-shipping-labels-address-label",
+      "title": "Address Label",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Shipping Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-functional-labels-shipping-labels-courier-label",
+      "storageKey": "labels-stickers-functional-labels-shipping-labels-courier-label",
+      "title": "Courier Label",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Shipping Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-functional-labels-shipping-labels-logistics-label",
+      "storageKey": "labels-stickers-functional-labels-shipping-labels-logistics-label",
+      "title": "Logistics Label",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Shipping Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-functional-labels-shipping-labels-pallet-label",
+      "storageKey": "labels-stickers-functional-labels-shipping-labels-pallet-label",
+      "title": "Pallet Label",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Shipping Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "inventory-labels",
+      "storageKey": "functional-labels/inventory-labels",
+      "title": "Inventory Labels",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Inventory Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-functional-labels-inventory-labels-stock-label",
+      "storageKey": "labels-stickers-functional-labels-inventory-labels-stock-label",
+      "title": "Stock Label",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Inventory Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-functional-labels-inventory-labels-sku-label",
+      "storageKey": "labels-stickers-functional-labels-inventory-labels-sku-label",
+      "title": "SKU Label",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Inventory Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-functional-labels-inventory-labels-asset-label",
+      "storageKey": "labels-stickers-functional-labels-inventory-labels-asset-label",
+      "title": "Asset Label",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Inventory Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-functional-labels-inventory-labels-warehouse-label",
+      "storageKey": "labels-stickers-functional-labels-inventory-labels-warehouse-label",
+      "title": "Warehouse Label",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Inventory Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "identification-labels",
+      "storageKey": "functional-labels/identification-labels",
+      "title": "Identification Labels",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Identification Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-functional-labels-identification-labels-name-label",
+      "storageKey": "labels-stickers-functional-labels-identification-labels-name-label",
+      "title": "Name Label",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Identification Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-functional-labels-identification-labels-equipment-label",
+      "storageKey": "labels-stickers-functional-labels-identification-labels-equipment-label",
+      "title": "Equipment Label",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Identification Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-functional-labels-identification-labels-cable-label",
+      "storageKey": "labels-stickers-functional-labels-identification-labels-cable-label",
+      "title": "Cable Label",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Identification Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-functional-labels-identification-labels-identification-sticker",
+      "storageKey": "labels-stickers-functional-labels-identification-labels-identification-sticker",
+      "title": "Identification Sticker",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Identification Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "information-labels",
+      "storageKey": "functional-labels/information-labels",
+      "title": "Information Labels",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Information Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-functional-labels-information-labels-instruction-label",
+      "storageKey": "labels-stickers-functional-labels-information-labels-instruction-label",
+      "title": "Instruction Label",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Information Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-functional-labels-information-labels-warning-label",
+      "storageKey": "labels-stickers-functional-labels-information-labels-warning-label",
+      "title": "Warning Label",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Information Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-functional-labels-information-labels-directional-label",
+      "storageKey": "labels-stickers-functional-labels-information-labels-directional-label",
+      "title": "Directional Label",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Information Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-functional-labels-information-labels-usage-label",
+      "storageKey": "labels-stickers-functional-labels-information-labels-usage-label",
+      "title": "Usage Label",
+      "categoryTitle": "Functional Labels",
+      "categorySlug": "functional-labels",
+      "subcategoryTitle": "Information Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "warning-labels",
+      "storageKey": "safety-and-warning-labels/warning-labels",
+      "title": "Warning Labels",
+      "categoryTitle": "Safety & Warning Labels",
+      "categorySlug": "safety-and-warning-labels",
+      "subcategoryTitle": "Warning Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-safety-and-warning-labels-warning-labels-caution-label",
+      "storageKey": "labels-stickers-safety-and-warning-labels-warning-labels-caution-label",
+      "title": "Caution Label",
+      "categoryTitle": "Safety & Warning Labels",
+      "categorySlug": "safety-and-warning-labels",
+      "subcategoryTitle": "Warning Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-safety-and-warning-labels-warning-labels-danger-label",
+      "storageKey": "labels-stickers-safety-and-warning-labels-warning-labels-danger-label",
+      "title": "Danger Label",
+      "categoryTitle": "Safety & Warning Labels",
+      "categorySlug": "safety-and-warning-labels",
+      "subcategoryTitle": "Warning Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-safety-and-warning-labels-warning-labels-hazard-label",
+      "storageKey": "labels-stickers-safety-and-warning-labels-warning-labels-hazard-label",
+      "title": "Hazard Label",
+      "categoryTitle": "Safety & Warning Labels",
+      "categorySlug": "safety-and-warning-labels",
+      "subcategoryTitle": "Warning Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "chemical-labels",
+      "storageKey": "safety-and-warning-labels/chemical-labels",
+      "title": "Chemical Labels",
+      "categoryTitle": "Safety & Warning Labels",
+      "categorySlug": "safety-and-warning-labels",
+      "subcategoryTitle": "Chemical Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-safety-and-warning-labels-chemical-labels-ghs-label",
+      "storageKey": "labels-stickers-safety-and-warning-labels-chemical-labels-ghs-label",
+      "title": "GHS Label",
+      "categoryTitle": "Safety & Warning Labels",
+      "categorySlug": "safety-and-warning-labels",
+      "subcategoryTitle": "Chemical Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-safety-and-warning-labels-chemical-labels-chemical-hazard-label",
+      "storageKey": "labels-stickers-safety-and-warning-labels-chemical-labels-chemical-hazard-label",
+      "title": "Chemical Hazard Label",
+      "categoryTitle": "Safety & Warning Labels",
+      "categorySlug": "safety-and-warning-labels",
+      "subcategoryTitle": "Chemical Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-safety-and-warning-labels-chemical-labels-chemical-identification-label",
+      "storageKey": "labels-stickers-safety-and-warning-labels-chemical-labels-chemical-identification-label",
+      "title": "Chemical Identification Label",
+      "categoryTitle": "Safety & Warning Labels",
+      "categorySlug": "safety-and-warning-labels",
+      "subcategoryTitle": "Chemical Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "electrical-safety-labels",
+      "storageKey": "safety-and-warning-labels/electrical-safety-labels",
+      "title": "Electrical Safety Labels",
+      "categoryTitle": "Safety & Warning Labels",
+      "categorySlug": "safety-and-warning-labels",
+      "subcategoryTitle": "Electrical Safety Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-safety-and-warning-labels-electrical-safety-labels-high-voltage-label",
+      "storageKey": "labels-stickers-safety-and-warning-labels-electrical-safety-labels-high-voltage-label",
+      "title": "High Voltage Label",
+      "categoryTitle": "Safety & Warning Labels",
+      "categorySlug": "safety-and-warning-labels",
+      "subcategoryTitle": "Electrical Safety Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-safety-and-warning-labels-electrical-safety-labels-electrical-hazard-label",
+      "storageKey": "labels-stickers-safety-and-warning-labels-electrical-safety-labels-electrical-hazard-label",
+      "title": "Electrical Hazard Label",
+      "categoryTitle": "Safety & Warning Labels",
+      "categorySlug": "safety-and-warning-labels",
+      "subcategoryTitle": "Electrical Safety Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-safety-and-warning-labels-electrical-safety-labels-equipment-safety-label",
+      "storageKey": "labels-stickers-safety-and-warning-labels-electrical-safety-labels-equipment-safety-label",
+      "title": "Equipment Safety Label",
+      "categoryTitle": "Safety & Warning Labels",
+      "categorySlug": "safety-and-warning-labels",
+      "subcategoryTitle": "Electrical Safety Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "compliance-labels",
+      "storageKey": "safety-and-warning-labels/compliance-labels",
+      "title": "Compliance Labels",
+      "categoryTitle": "Safety & Warning Labels",
+      "categorySlug": "safety-and-warning-labels",
+      "subcategoryTitle": "Compliance Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-safety-and-warning-labels-compliance-labels-regulatory-label",
+      "storageKey": "labels-stickers-safety-and-warning-labels-compliance-labels-regulatory-label",
+      "title": "Regulatory Label",
+      "categoryTitle": "Safety & Warning Labels",
+      "categorySlug": "safety-and-warning-labels",
+      "subcategoryTitle": "Compliance Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-safety-and-warning-labels-compliance-labels-certification-label",
+      "storageKey": "labels-stickers-safety-and-warning-labels-compliance-labels-certification-label",
+      "title": "Certification Label",
+      "categoryTitle": "Safety & Warning Labels",
+      "categorySlug": "safety-and-warning-labels",
+      "subcategoryTitle": "Compliance Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-safety-and-warning-labels-compliance-labels-compliance-label",
+      "storageKey": "labels-stickers-safety-and-warning-labels-compliance-labels-compliance-label",
+      "title": "Compliance Label",
+      "categoryTitle": "Safety & Warning Labels",
+      "categorySlug": "safety-and-warning-labels",
+      "subcategoryTitle": "Compliance Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "tamper-evident-labels",
+      "storageKey": "security-and-authentication-labels/tamper-evident-labels",
+      "title": "Tamper-Evident Labels",
+      "categoryTitle": "Security & Authentication Labels",
+      "categorySlug": "security-and-authentication-labels",
+      "subcategoryTitle": "Tamper-Evident Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-security-and-authentication-labels-tamper-evident-labels-void-label",
+      "storageKey": "labels-stickers-security-and-authentication-labels-tamper-evident-labels-void-label",
+      "title": "Void Label",
+      "categoryTitle": "Security & Authentication Labels",
+      "categorySlug": "security-and-authentication-labels",
+      "subcategoryTitle": "Tamper-Evident Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-security-and-authentication-labels-tamper-evident-labels-destructible-label",
+      "storageKey": "labels-stickers-security-and-authentication-labels-tamper-evident-labels-destructible-label",
+      "title": "Destructible Label",
+      "categoryTitle": "Security & Authentication Labels",
+      "categorySlug": "security-and-authentication-labels",
+      "subcategoryTitle": "Tamper-Evident Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-security-and-authentication-labels-tamper-evident-labels-tamper-seal-label",
+      "storageKey": "labels-stickers-security-and-authentication-labels-tamper-evident-labels-tamper-seal-label",
+      "title": "Tamper Seal Label",
+      "categoryTitle": "Security & Authentication Labels",
+      "categorySlug": "security-and-authentication-labels",
+      "subcategoryTitle": "Tamper-Evident Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-security-and-authentication-labels-tamper-evident-labels-security-seal",
+      "storageKey": "labels-stickers-security-and-authentication-labels-tamper-evident-labels-security-seal",
+      "title": "Security Seal",
+      "categoryTitle": "Security & Authentication Labels",
+      "categorySlug": "security-and-authentication-labels",
+      "subcategoryTitle": "Tamper-Evident Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "holographic-labels",
+      "storageKey": "security-and-authentication-labels/holographic-labels",
+      "title": "Holographic Labels",
+      "categoryTitle": "Security & Authentication Labels",
+      "categorySlug": "security-and-authentication-labels",
+      "subcategoryTitle": "Holographic Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-security-and-authentication-labels-holographic-labels-standard-hologram",
+      "storageKey": "labels-stickers-security-and-authentication-labels-holographic-labels-standard-hologram",
+      "title": "Standard Hologram",
+      "categoryTitle": "Security & Authentication Labels",
+      "categorySlug": "security-and-authentication-labels",
+      "subcategoryTitle": "Holographic Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-security-and-authentication-labels-holographic-labels-custom-hologram",
+      "storageKey": "labels-stickers-security-and-authentication-labels-holographic-labels-custom-hologram",
+      "title": "Custom Hologram",
+      "categoryTitle": "Security & Authentication Labels",
+      "categorySlug": "security-and-authentication-labels",
+      "subcategoryTitle": "Holographic Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-security-and-authentication-labels-holographic-labels-3d-hologram",
+      "storageKey": "labels-stickers-security-and-authentication-labels-holographic-labels-3d-hologram",
+      "title": "3D Hologram",
+      "categoryTitle": "Security & Authentication Labels",
+      "categorySlug": "security-and-authentication-labels",
+      "subcategoryTitle": "Holographic Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "anti-counterfeit-labels",
+      "storageKey": "security-and-authentication-labels/anti-counterfeit-labels",
+      "title": "Anti-Counterfeit Labels",
+      "categoryTitle": "Security & Authentication Labels",
+      "categorySlug": "security-and-authentication-labels",
+      "subcategoryTitle": "Anti-Counterfeit Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-security-and-authentication-labels-anti-counterfeit-labels-authentication-label",
+      "storageKey": "labels-stickers-security-and-authentication-labels-anti-counterfeit-labels-authentication-label",
+      "title": "Authentication Label",
+      "categoryTitle": "Security & Authentication Labels",
+      "categorySlug": "security-and-authentication-labels",
+      "subcategoryTitle": "Anti-Counterfeit Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-security-and-authentication-labels-anti-counterfeit-labels-serialized-label",
+      "storageKey": "labels-stickers-security-and-authentication-labels-anti-counterfeit-labels-serialized-label",
+      "title": "Serialized Label",
+      "categoryTitle": "Security & Authentication Labels",
+      "categorySlug": "security-and-authentication-labels",
+      "subcategoryTitle": "Anti-Counterfeit Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-security-and-authentication-labels-anti-counterfeit-labels-qr-authentication-label",
+      "storageKey": "labels-stickers-security-and-authentication-labels-anti-counterfeit-labels-qr-authentication-label",
+      "title": "QR Authentication Label",
+      "categoryTitle": "Security & Authentication Labels",
+      "categorySlug": "security-and-authentication-labels",
+      "subcategoryTitle": "Anti-Counterfeit Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-security-and-authentication-labels-anti-counterfeit-labels-nfc-authentication-label",
+      "storageKey": "labels-stickers-security-and-authentication-labels-anti-counterfeit-labels-nfc-authentication-label",
+      "title": "NFC Authentication Label",
+      "categoryTitle": "Security & Authentication Labels",
+      "categorySlug": "security-and-authentication-labels",
+      "subcategoryTitle": "Anti-Counterfeit Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "evidence-labels",
+      "storageKey": "security-and-authentication-labels/evidence-labels",
+      "title": "Evidence Labels",
+      "categoryTitle": "Security & Authentication Labels",
+      "categorySlug": "security-and-authentication-labels",
+      "subcategoryTitle": "Evidence Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-security-and-authentication-labels-evidence-labels-void-seal",
+      "storageKey": "labels-stickers-security-and-authentication-labels-evidence-labels-void-seal",
+      "title": "Void Seal",
+      "categoryTitle": "Security & Authentication Labels",
+      "categorySlug": "security-and-authentication-labels",
+      "subcategoryTitle": "Evidence Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-security-and-authentication-labels-evidence-labels-destructible-seal",
+      "storageKey": "labels-stickers-security-and-authentication-labels-evidence-labels-destructible-seal",
+      "title": "Destructible Seal",
+      "categoryTitle": "Security & Authentication Labels",
+      "categorySlug": "security-and-authentication-labels",
+      "subcategoryTitle": "Evidence Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-security-and-authentication-labels-evidence-labels-security-seal",
+      "storageKey": "labels-stickers-security-and-authentication-labels-evidence-labels-security-seal",
+      "title": "Security Seal",
+      "categoryTitle": "Security & Authentication Labels",
+      "categorySlug": "security-and-authentication-labels",
+      "subcategoryTitle": "Evidence Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "variable-data-labels",
+      "storageKey": "variable-and-smart-labels/variable-data-labels",
+      "title": "Variable Data Labels",
+      "categoryTitle": "Variable & Smart Labels",
+      "categorySlug": "variable-and-smart-labels",
+      "subcategoryTitle": "Variable Data Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-variable-and-smart-labels-variable-data-labels-serialized-label",
+      "storageKey": "labels-stickers-variable-and-smart-labels-variable-data-labels-serialized-label",
+      "title": "Serialized Label",
+      "categoryTitle": "Variable & Smart Labels",
+      "categorySlug": "variable-and-smart-labels",
+      "subcategoryTitle": "Variable Data Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-variable-and-smart-labels-variable-data-labels-batch-label",
+      "storageKey": "labels-stickers-variable-and-smart-labels-variable-data-labels-batch-label",
+      "title": "Batch Label",
+      "categoryTitle": "Variable & Smart Labels",
+      "categorySlug": "variable-and-smart-labels",
+      "subcategoryTitle": "Variable Data Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-variable-and-smart-labels-variable-data-labels-lot-label",
+      "storageKey": "labels-stickers-variable-and-smart-labels-variable-data-labels-lot-label",
+      "title": "Lot Label",
+      "categoryTitle": "Variable & Smart Labels",
+      "categorySlug": "variable-and-smart-labels",
+      "subcategoryTitle": "Variable Data Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-variable-and-smart-labels-variable-data-labels-expiry-label",
+      "storageKey": "labels-stickers-variable-and-smart-labels-variable-data-labels-expiry-label",
+      "title": "Expiry Label",
+      "categoryTitle": "Variable & Smart Labels",
+      "categorySlug": "variable-and-smart-labels",
+      "subcategoryTitle": "Variable Data Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "qr-labels",
+      "storageKey": "variable-and-smart-labels/qr-labels",
+      "title": "QR Labels",
+      "categoryTitle": "Variable & Smart Labels",
+      "categorySlug": "variable-and-smart-labels",
+      "subcategoryTitle": "QR Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-variable-and-smart-labels-qr-labels-static-qr-label",
+      "storageKey": "labels-stickers-variable-and-smart-labels-qr-labels-static-qr-label",
+      "title": "Static QR Label",
+      "categoryTitle": "Variable & Smart Labels",
+      "categorySlug": "variable-and-smart-labels",
+      "subcategoryTitle": "QR Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-variable-and-smart-labels-qr-labels-dynamic-qr-label",
+      "storageKey": "labels-stickers-variable-and-smart-labels-qr-labels-dynamic-qr-label",
+      "title": "Dynamic QR Label",
+      "categoryTitle": "Variable & Smart Labels",
+      "categorySlug": "variable-and-smart-labels",
+      "subcategoryTitle": "QR Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-variable-and-smart-labels-qr-labels-serialized-qr-label",
+      "storageKey": "labels-stickers-variable-and-smart-labels-qr-labels-serialized-qr-label",
+      "title": "Serialized QR Label",
+      "categoryTitle": "Variable & Smart Labels",
+      "categorySlug": "variable-and-smart-labels",
+      "subcategoryTitle": "QR Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "nfc-labels",
+      "storageKey": "variable-and-smart-labels/nfc-labels",
+      "title": "NFC Labels",
+      "categoryTitle": "Variable & Smart Labels",
+      "categorySlug": "variable-and-smart-labels",
+      "subcategoryTitle": "NFC Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-variable-and-smart-labels-nfc-labels-nfc-sticker",
+      "storageKey": "labels-stickers-variable-and-smart-labels-nfc-labels-nfc-sticker",
+      "title": "NFC Sticker",
+      "categoryTitle": "Variable & Smart Labels",
+      "categorySlug": "variable-and-smart-labels",
+      "subcategoryTitle": "NFC Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-variable-and-smart-labels-nfc-labels-nfc-product-label",
+      "storageKey": "labels-stickers-variable-and-smart-labels-nfc-labels-nfc-product-label",
+      "title": "NFC Product Label",
+      "categoryTitle": "Variable & Smart Labels",
+      "categorySlug": "variable-and-smart-labels",
+      "subcategoryTitle": "NFC Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-variable-and-smart-labels-nfc-labels-nfc-authentication-label",
+      "storageKey": "labels-stickers-variable-and-smart-labels-nfc-labels-nfc-authentication-label",
+      "title": "NFC Authentication Label",
+      "categoryTitle": "Variable & Smart Labels",
+      "categorySlug": "variable-and-smart-labels",
+      "subcategoryTitle": "NFC Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "rfid-labels",
+      "storageKey": "variable-and-smart-labels/rfid-labels",
+      "title": "RFID Labels",
+      "categoryTitle": "Variable & Smart Labels",
+      "categorySlug": "variable-and-smart-labels",
+      "subcategoryTitle": "RFID Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-variable-and-smart-labels-rfid-labels-rfid-product-label",
+      "storageKey": "labels-stickers-variable-and-smart-labels-rfid-labels-rfid-product-label",
+      "title": "RFID Product Label",
+      "categoryTitle": "Variable & Smart Labels",
+      "categorySlug": "variable-and-smart-labels",
+      "subcategoryTitle": "RFID Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-variable-and-smart-labels-rfid-labels-rfid-inventory-label",
+      "storageKey": "labels-stickers-variable-and-smart-labels-rfid-labels-rfid-inventory-label",
+      "title": "RFID Inventory Label",
+      "categoryTitle": "Variable & Smart Labels",
+      "categorySlug": "variable-and-smart-labels",
+      "subcategoryTitle": "RFID Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-variable-and-smart-labels-rfid-labels-rfid-shipping-label",
+      "storageKey": "labels-stickers-variable-and-smart-labels-rfid-labels-rfid-shipping-label",
+      "title": "RFID Shipping Label",
+      "categoryTitle": "Variable & Smart Labels",
+      "categorySlug": "variable-and-smart-labels",
+      "subcategoryTitle": "RFID Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-variable-and-smart-labels-rfid-labels-rfid-asset-label",
+      "storageKey": "labels-stickers-variable-and-smart-labels-rfid-labels-rfid-asset-label",
+      "title": "RFID Asset Label",
+      "categoryTitle": "Variable & Smart Labels",
+      "categorySlug": "variable-and-smart-labels",
+      "subcategoryTitle": "RFID Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "foil-labels",
+      "storageKey": "specialty-decorative-labels/foil-labels",
+      "title": "Foil Labels",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Foil Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-specialty-decorative-labels-foil-labels-gold-foil",
+      "storageKey": "labels-stickers-specialty-decorative-labels-foil-labels-gold-foil",
+      "title": "Gold Foil",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Foil Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-specialty-decorative-labels-foil-labels-silver-foil",
+      "storageKey": "labels-stickers-specialty-decorative-labels-foil-labels-silver-foil",
+      "title": "Silver Foil",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Foil Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-specialty-decorative-labels-foil-labels-holographic-foil",
+      "storageKey": "labels-stickers-specialty-decorative-labels-foil-labels-holographic-foil",
+      "title": "Holographic Foil",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Foil Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-specialty-decorative-labels-foil-labels-colored-foil",
+      "storageKey": "labels-stickers-specialty-decorative-labels-foil-labels-colored-foil",
+      "title": "Colored Foil",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Foil Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "metallic-labels",
+      "storageKey": "specialty-decorative-labels/metallic-labels",
+      "title": "Metallic Labels",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Metallic Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-specialty-decorative-labels-metallic-labels-gold-metallic",
+      "storageKey": "labels-stickers-specialty-decorative-labels-metallic-labels-gold-metallic",
+      "title": "Gold Metallic",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Metallic Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-specialty-decorative-labels-metallic-labels-silver-metallic",
+      "storageKey": "labels-stickers-specialty-decorative-labels-metallic-labels-silver-metallic",
+      "title": "Silver Metallic",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Metallic Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-specialty-decorative-labels-metallic-labels-chrome-metallic",
+      "storageKey": "labels-stickers-specialty-decorative-labels-metallic-labels-chrome-metallic",
+      "title": "Chrome Metallic",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Metallic Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "embossed-labels",
+      "storageKey": "specialty-decorative-labels/embossed-labels",
+      "title": "Embossed Labels",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Embossed Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-specialty-decorative-labels-embossed-labels-raised-emboss",
+      "storageKey": "labels-stickers-specialty-decorative-labels-embossed-labels-raised-emboss",
+      "title": "Raised Emboss",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Embossed Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-specialty-decorative-labels-embossed-labels-deboss",
+      "storageKey": "labels-stickers-specialty-decorative-labels-embossed-labels-deboss",
+      "title": "Deboss",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Embossed Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-specialty-decorative-labels-embossed-labels-multi-level-emboss",
+      "storageKey": "labels-stickers-specialty-decorative-labels-embossed-labels-multi-level-emboss",
+      "title": "Multi-Level Emboss",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Embossed Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "textured-labels",
+      "storageKey": "specialty-decorative-labels/textured-labels",
+      "title": "Textured Labels",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Textured Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-specialty-decorative-labels-textured-labels-linen-texture",
+      "storageKey": "labels-stickers-specialty-decorative-labels-textured-labels-linen-texture",
+      "title": "Linen Texture",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Textured Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-specialty-decorative-labels-textured-labels-soft-touch",
+      "storageKey": "labels-stickers-specialty-decorative-labels-textured-labels-soft-touch",
+      "title": "Soft-Touch",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Textured Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-specialty-decorative-labels-textured-labels-embossed-texture",
+      "storageKey": "labels-stickers-specialty-decorative-labels-textured-labels-embossed-texture",
+      "title": "Embossed Texture",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Textured Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "premium-labels",
+      "storageKey": "specialty-decorative-labels/premium-labels",
+      "title": "Premium Labels",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Premium Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-specialty-decorative-labels-premium-labels-luxury-label",
+      "storageKey": "labels-stickers-specialty-decorative-labels-premium-labels-luxury-label",
+      "title": "Luxury Label",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Premium Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-specialty-decorative-labels-premium-labels-wine-label",
+      "storageKey": "labels-stickers-specialty-decorative-labels-premium-labels-wine-label",
+      "title": "Wine Label",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Premium Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-specialty-decorative-labels-premium-labels-artisan-label",
+      "storageKey": "labels-stickers-specialty-decorative-labels-premium-labels-artisan-label",
+      "title": "Artisan Label",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Premium Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-specialty-decorative-labels-premium-labels-premium-brand-label",
+      "storageKey": "labels-stickers-specialty-decorative-labels-premium-labels-premium-brand-label",
+      "title": "Premium Brand Label",
+      "categoryTitle": "Specialty / Decorative Labels",
+      "categorySlug": "specialty-decorative-labels",
+      "subcategoryTitle": "Premium Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "hang-tags",
+      "storageKey": "tags/hang-tags",
+      "title": "Hang Tags",
+      "categoryTitle": "Tags",
+      "categorySlug": "tags",
+      "subcategoryTitle": "Hang Tags"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-tags-hang-tags-product-hang-tag",
+      "storageKey": "labels-stickers-tags-hang-tags-product-hang-tag",
+      "title": "Product Hang Tag",
+      "categoryTitle": "Tags",
+      "categorySlug": "tags",
+      "subcategoryTitle": "Hang Tags"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-tags-hang-tags-clothing-hang-tag",
+      "storageKey": "labels-stickers-tags-hang-tags-clothing-hang-tag",
+      "title": "Clothing Hang Tag",
+      "categoryTitle": "Tags",
+      "categorySlug": "tags",
+      "subcategoryTitle": "Hang Tags"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-tags-hang-tags-price-hang-tag",
+      "storageKey": "labels-stickers-tags-hang-tags-price-hang-tag",
+      "title": "Price Hang Tag",
+      "categoryTitle": "Tags",
+      "categorySlug": "tags",
+      "subcategoryTitle": "Hang Tags"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-tags-hang-tags-promotional-hang-tag",
+      "storageKey": "labels-stickers-tags-hang-tags-promotional-hang-tag",
+      "title": "Promotional Hang Tag",
+      "categoryTitle": "Tags",
+      "categorySlug": "tags",
+      "subcategoryTitle": "Hang Tags"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "swing-tags",
+      "storageKey": "tags/swing-tags",
+      "title": "Swing Tags",
+      "categoryTitle": "Tags",
+      "categorySlug": "tags",
+      "subcategoryTitle": "Swing Tags"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-tags-swing-tags-apparel-swing-tag",
+      "storageKey": "labels-stickers-tags-swing-tags-apparel-swing-tag",
+      "title": "Apparel Swing Tag",
+      "categoryTitle": "Tags",
+      "categorySlug": "tags",
+      "subcategoryTitle": "Swing Tags"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-tags-swing-tags-retail-swing-tag",
+      "storageKey": "labels-stickers-tags-swing-tags-retail-swing-tag",
+      "title": "Retail Swing Tag",
+      "categoryTitle": "Tags",
+      "categorySlug": "tags",
+      "subcategoryTitle": "Swing Tags"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-tags-swing-tags-product-swing-tag",
+      "storageKey": "labels-stickers-tags-swing-tags-product-swing-tag",
+      "title": "Product Swing Tag",
+      "categoryTitle": "Tags",
+      "categorySlug": "tags",
+      "subcategoryTitle": "Swing Tags"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "tie-on-tags",
+      "storageKey": "tags/tie-on-tags",
+      "title": "Tie-On Tags",
+      "categoryTitle": "Tags",
+      "categorySlug": "tags",
+      "subcategoryTitle": "Tie-On Tags"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-tags-tie-on-tags-string-tag",
+      "storageKey": "labels-stickers-tags-tie-on-tags-string-tag",
+      "title": "String Tag",
+      "categoryTitle": "Tags",
+      "categorySlug": "tags",
+      "subcategoryTitle": "Tie-On Tags"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-tags-tie-on-tags-wire-tag",
+      "storageKey": "labels-stickers-tags-tie-on-tags-wire-tag",
+      "title": "Wire Tag",
+      "categoryTitle": "Tags",
+      "categorySlug": "tags",
+      "subcategoryTitle": "Tie-On Tags"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-tags-tie-on-tags-elastic-tag",
+      "storageKey": "labels-stickers-tags-tie-on-tags-elastic-tag",
+      "title": "Elastic Tag",
+      "categoryTitle": "Tags",
+      "categorySlug": "tags",
+      "subcategoryTitle": "Tie-On Tags"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "specialty-tags",
+      "storageKey": "tags/specialty-tags",
+      "title": "Specialty Tags",
+      "categoryTitle": "Tags",
+      "categorySlug": "tags",
+      "subcategoryTitle": "Specialty Tags"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-tags-specialty-tags-luggage-tag",
+      "storageKey": "labels-stickers-tags-specialty-tags-luggage-tag",
+      "title": "Luggage Tag",
+      "categoryTitle": "Tags",
+      "categorySlug": "tags",
+      "subcategoryTitle": "Specialty Tags"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-tags-specialty-tags-gift-tag",
+      "storageKey": "labels-stickers-tags-specialty-tags-gift-tag",
+      "title": "Gift Tag",
+      "categoryTitle": "Tags",
+      "categorySlug": "tags",
+      "subcategoryTitle": "Specialty Tags"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-tags-specialty-tags-plant-tag",
+      "storageKey": "labels-stickers-tags-specialty-tags-plant-tag",
+      "title": "Plant Tag",
+      "categoryTitle": "Tags",
+      "categorySlug": "tags",
+      "subcategoryTitle": "Specialty Tags"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-tags-specialty-tags-jewelry-tag",
+      "storageKey": "labels-stickers-tags-specialty-tags-jewelry-tag",
+      "title": "Jewelry Tag",
+      "categoryTitle": "Tags",
+      "categorySlug": "tags",
+      "subcategoryTitle": "Specialty Tags"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "product-labels",
+      "storageKey": "application-based-labels/product-labels",
+      "title": "Product Labels",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Product Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-product-labels-food-label",
+      "storageKey": "labels-stickers-application-based-labels-product-labels-food-label",
+      "title": "Food Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Product Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-product-labels-beverage-label",
+      "storageKey": "labels-stickers-application-based-labels-product-labels-beverage-label",
+      "title": "Beverage Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Product Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-product-labels-cosmetic-label",
+      "storageKey": "labels-stickers-application-based-labels-product-labels-cosmetic-label",
+      "title": "Cosmetic Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Product Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-product-labels-pharmaceutical-label",
+      "storageKey": "labels-stickers-application-based-labels-product-labels-pharmaceutical-label",
+      "title": "Pharmaceutical Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Product Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-product-labels-personal-care-label",
+      "storageKey": "labels-stickers-application-based-labels-product-labels-personal-care-label",
+      "title": "Personal Care Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Product Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-product-labels-household-product-label",
+      "storageKey": "labels-stickers-application-based-labels-product-labels-household-product-label",
+      "title": "Household Product Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Product Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "food-and-beverage-labels",
+      "storageKey": "application-based-labels/food-and-beverage-labels",
+      "title": "Food & Beverage Labels",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Food & Beverage Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-food-and-beverage-labels-bottle-label",
+      "storageKey": "labels-stickers-application-based-labels-food-and-beverage-labels-bottle-label",
+      "title": "Bottle Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Food & Beverage Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-food-and-beverage-labels-jar-label",
+      "storageKey": "labels-stickers-application-based-labels-food-and-beverage-labels-jar-label",
+      "title": "Jar Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Food & Beverage Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-food-and-beverage-labels-can-label",
+      "storageKey": "labels-stickers-application-based-labels-food-and-beverage-labels-can-label",
+      "title": "Can Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Food & Beverage Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-food-and-beverage-labels-pouch-label",
+      "storageKey": "labels-stickers-application-based-labels-food-and-beverage-labels-pouch-label",
+      "title": "Pouch Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Food & Beverage Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-food-and-beverage-labels-wine-label",
+      "storageKey": "labels-stickers-application-based-labels-food-and-beverage-labels-wine-label",
+      "title": "Wine Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Food & Beverage Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-food-and-beverage-labels-beer-label",
+      "storageKey": "labels-stickers-application-based-labels-food-and-beverage-labels-beer-label",
+      "title": "Beer Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Food & Beverage Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "cosmetic-and-personal-care-labels",
+      "storageKey": "application-based-labels/cosmetic-and-personal-care-labels",
+      "title": "Cosmetic & Personal Care Labels",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Cosmetic & Personal Care Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-cosmetic-and-personal-care-labels-skincare-label",
+      "storageKey": "labels-stickers-application-based-labels-cosmetic-and-personal-care-labels-skincare-label",
+      "title": "Skincare Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Cosmetic & Personal Care Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-cosmetic-and-personal-care-labels-haircare-label",
+      "storageKey": "labels-stickers-application-based-labels-cosmetic-and-personal-care-labels-haircare-label",
+      "title": "Haircare Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Cosmetic & Personal Care Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-cosmetic-and-personal-care-labels-makeup-label",
+      "storageKey": "labels-stickers-application-based-labels-cosmetic-and-personal-care-labels-makeup-label",
+      "title": "Makeup Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Cosmetic & Personal Care Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-cosmetic-and-personal-care-labels-perfume-label",
+      "storageKey": "labels-stickers-application-based-labels-cosmetic-and-personal-care-labels-perfume-label",
+      "title": "Perfume Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Cosmetic & Personal Care Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-cosmetic-and-personal-care-labels-personal-care-label",
+      "storageKey": "labels-stickers-application-based-labels-cosmetic-and-personal-care-labels-personal-care-label",
+      "title": "Personal Care Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Cosmetic & Personal Care Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "pharmaceutical-labels",
+      "storageKey": "application-based-labels/pharmaceutical-labels",
+      "title": "Pharmaceutical Labels",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Pharmaceutical Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-pharmaceutical-labels-medicine-label",
+      "storageKey": "labels-stickers-application-based-labels-pharmaceutical-labels-medicine-label",
+      "title": "Medicine Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Pharmaceutical Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-pharmaceutical-labels-prescription-label",
+      "storageKey": "labels-stickers-application-based-labels-pharmaceutical-labels-prescription-label",
+      "title": "Prescription Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Pharmaceutical Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-pharmaceutical-labels-bottle-label",
+      "storageKey": "labels-stickers-application-based-labels-pharmaceutical-labels-bottle-label",
+      "title": "Bottle Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Pharmaceutical Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-pharmaceutical-labels-vial-label",
+      "storageKey": "labels-stickers-application-based-labels-pharmaceutical-labels-vial-label",
+      "title": "Vial Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Pharmaceutical Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-pharmaceutical-labels-medical-device-label",
+      "storageKey": "labels-stickers-application-based-labels-pharmaceutical-labels-medical-device-label",
+      "title": "Medical Device Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Pharmaceutical Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "industrial-labels",
+      "storageKey": "application-based-labels/industrial-labels",
+      "title": "Industrial Labels",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Industrial Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-industrial-labels-machine-label",
+      "storageKey": "labels-stickers-application-based-labels-industrial-labels-machine-label",
+      "title": "Machine Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Industrial Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-industrial-labels-equipment-label",
+      "storageKey": "labels-stickers-application-based-labels-industrial-labels-equipment-label",
+      "title": "Equipment Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Industrial Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-industrial-labels-chemical-label",
+      "storageKey": "labels-stickers-application-based-labels-industrial-labels-chemical-label",
+      "title": "Chemical Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Industrial Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-industrial-labels-pipe-label",
+      "storageKey": "labels-stickers-application-based-labels-industrial-labels-pipe-label",
+      "title": "Pipe Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Industrial Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-industrial-labels-cable-label",
+      "storageKey": "labels-stickers-application-based-labels-industrial-labels-cable-label",
+      "title": "Cable Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Industrial Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "retail-labels",
+      "storageKey": "application-based-labels/retail-labels",
+      "title": "Retail Labels",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Retail Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-retail-labels-price-label",
+      "storageKey": "labels-stickers-application-based-labels-retail-labels-price-label",
+      "title": "Price Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Retail Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-retail-labels-shelf-label",
+      "storageKey": "labels-stickers-application-based-labels-retail-labels-shelf-label",
+      "title": "Shelf Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Retail Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-retail-labels-promotional-label",
+      "storageKey": "labels-stickers-application-based-labels-retail-labels-promotional-label",
+      "title": "Promotional Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Retail Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-retail-labels-sale-label",
+      "storageKey": "labels-stickers-application-based-labels-retail-labels-sale-label",
+      "title": "Sale Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Retail Labels"
+    },
+    {
+      "kind": "subcategory",
+      "slug": "shipping-and-logistics-labels",
+      "storageKey": "application-based-labels/shipping-and-logistics-labels",
+      "title": "Shipping & Logistics Labels",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Shipping & Logistics Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-shipping-and-logistics-labels-shipping-label",
+      "storageKey": "labels-stickers-application-based-labels-shipping-and-logistics-labels-shipping-label",
+      "title": "Shipping Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Shipping & Logistics Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-shipping-and-logistics-labels-address-label",
+      "storageKey": "labels-stickers-application-based-labels-shipping-and-logistics-labels-address-label",
+      "title": "Address Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Shipping & Logistics Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-shipping-and-logistics-labels-barcode-label",
+      "storageKey": "labels-stickers-application-based-labels-shipping-and-logistics-labels-barcode-label",
+      "title": "Barcode Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Shipping & Logistics Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-shipping-and-logistics-labels-pallet-label",
+      "storageKey": "labels-stickers-application-based-labels-shipping-and-logistics-labels-pallet-label",
+      "title": "Pallet Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Shipping & Logistics Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-shipping-and-logistics-labels-fragile-label",
+      "storageKey": "labels-stickers-application-based-labels-shipping-and-logistics-labels-fragile-label",
+      "title": "Fragile Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Shipping & Logistics Labels"
+    },
+    {
+      "kind": "product",
+      "slug": "labels-stickers-application-based-labels-shipping-and-logistics-labels-handling-label",
+      "storageKey": "labels-stickers-application-based-labels-shipping-and-logistics-labels-handling-label",
+      "title": "Handling Label",
+      "categoryTitle": "Application-Based Labels",
+      "categorySlug": "application-based-labels",
+      "subcategoryTitle": "Shipping & Logistics Labels"
+    }
+  ]
+}

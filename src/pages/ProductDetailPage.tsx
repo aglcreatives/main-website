@@ -369,7 +369,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0 }}
                   transition={{ duration: 0.3 }}
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-contain p-4 bg-[#f2eee7]"
                 />
               </AnimatePresence>
 
@@ -427,7 +427,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                         img.alt || `${product.name} gallery image ${idx + 1}`
                       }
                       referrerPolicy="no-referrer"
-                      className="w-full h-full object-cover rounded-lg"
+                      className="w-full h-full object-contain rounded-lg bg-[#f2eee7] p-1"
                     />
                   </button>
                 ))}
