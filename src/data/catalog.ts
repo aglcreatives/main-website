@@ -39,6 +39,10 @@ import {
   RETAIL_ECOMMERCE_CATEGORY_IMAGE,
   retailCategoryListImage,
 } from './retail/retailCategoryImages';
+import {
+  retailProductPrimary,
+  retailSubcategoryPrimary,
+} from './retail/retailImagePaths';
 
 export type Specification = { label: string; value: string };
 
@@ -482,7 +486,64 @@ const retailImage=(title:string)=>svgToDataUri(`<svg xmlns="http://www.w3.org/20
 const retailCategoryCardImage = (category: RetailCategoryDefinition) =>
   retailCategoryListImage(category.slug) ?? retailImage(category.title);
 
-const RETAIL_ECOMMERCE_NODES:CatalogNode[]=RETAIL_ECOMMERCE_DEFINITIONS.map(c=>({id:c.id,slug:c.slug,title:c.title,subtitle:c.subtitle,description:c.description,image:retailCategoryCardImage(c),images:[1,2,3].map(i=>({key:`${c.slug}-${i}`,url:i===1?retailCategoryCardImage(c):retailImage(c.title)})),children:c.subcategories.map(s=>({id:s.id,slug:s.slug,title:s.title,subtitle:s.subtitle,description:s.description,image:retailImage(s.title),images:[1,2,3].map(i=>({key:`${s.slug}-${i}`,url:retailImage(s.title)})),children:s.products.map(p=>({id:p.id,slug:p.slug,title:p.title,subtitle:p.subtitle,description:p.description,image:retailImage(p.title),images:[1,2,3].map(i=>({key:`${p.slug}-${i}`,url:retailImage(p.title)})),features:p.features,benefits:p.features,applications:[p.useCase],specifications:[{label:'Format',value:p.subcategory},{label:'Material',value:'Specified for retail or fulfillment use'},{label:'Print',value:'Custom branding where applicable'}]}))}))}));
+const retailSubcategoryCardImage = (
+  categorySlug: string,
+  subcategory: RetailCategoryDefinition['subcategories'][number],
+) => retailSubcategoryPrimary(categorySlug, subcategory.slug);
+
+const retailProductCardImage = (product: RetailProductDefinition) =>
+  retailProductPrimary(product.slug);
+
+const RETAIL_ECOMMERCE_NODES: CatalogNode[] = RETAIL_ECOMMERCE_DEFINITIONS.map((category) => ({
+  id: category.id,
+  slug: category.slug,
+  title: category.title,
+  subtitle: category.subtitle,
+  description: category.description,
+  image: retailCategoryCardImage(category),
+  images: [1, 2, 3].map((index) => ({
+    key: `${category.slug}-${index}`,
+    url: index === 1 ? retailCategoryCardImage(category) : retailImage(category.title),
+  })),
+  children: category.subcategories.map((subcategory) => {
+    const subImage = retailSubcategoryCardImage(category.slug, subcategory);
+    return {
+      id: subcategory.id,
+      slug: subcategory.slug,
+      title: subcategory.title,
+      subtitle: subcategory.subtitle,
+      description: subcategory.description,
+      image: subImage,
+      images: [1, 2, 3].map((index) => ({
+        key: `${subcategory.slug}-${index}`,
+        url: index === 1 ? subImage : retailImage(subcategory.title),
+      })),
+      children: subcategory.products.map((product) => {
+        const productImage = retailProductCardImage(product);
+        return {
+          id: product.id,
+          slug: product.slug,
+          title: product.title,
+          subtitle: product.subtitle,
+          description: product.description,
+          image: productImage,
+          images: [1, 2, 3].map((index) => ({
+            key: `${product.slug}-${index}`,
+            url: index === 1 ? productImage : retailImage(product.title),
+          })),
+          features: product.features,
+          benefits: product.features,
+          applications: [product.useCase],
+          specifications: [
+            { label: 'Format', value: product.subcategory },
+            { label: 'Material', value: 'Specified for retail or fulfillment use' },
+            { label: 'Print', value: 'Custom branding where applicable' },
+          ],
+        };
+      }),
+    };
+  }),
+}));
 
 export const CATALOG_ROOT: CatalogNode[] = [
   {

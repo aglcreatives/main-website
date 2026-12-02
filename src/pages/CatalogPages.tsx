@@ -13,6 +13,10 @@ import {
   labelCardListImage,
 } from "../data/labels/labelCardListImage";
 import { retailCategoryListImage } from "../data/retail/retailCategoryImages";
+import {
+  isRetailEcommerceBranch,
+  retailCardListImage,
+} from "../data/retail/retailCardListImage";
 import { PRODUCTS } from "../data/products";
 
 const CatalogLoadingImage: React.FC<{
@@ -229,6 +233,7 @@ const ProgressiveCards: React.FC<{
   boxCategoryListing?: boolean;
   labelCategoryListing?: boolean;
   retailCategoryListing?: boolean;
+  retailBranchListing?: boolean;
 }> = ({
   nodes,
   ancestors,
@@ -236,9 +241,13 @@ const ProgressiveCards: React.FC<{
   boxCategoryListing = false,
   labelCategoryListing = false,
   retailCategoryListing = false,
+  retailBranchListing = false,
 }) => {
   const showAllCards =
-    boxCategoryListing || labelCategoryListing || retailCategoryListing;
+    boxCategoryListing ||
+    labelCategoryListing ||
+    retailCategoryListing ||
+    retailBranchListing;
   const [visible, setVisible] = useState(() =>
     showAllCards ? nodes.length : 5,
   );
@@ -267,7 +276,7 @@ const ProgressiveCards: React.FC<{
         <h2 className="font-heading mt-2 text-4xl font-bold">{title}</h2>
       </div>
       <div
-        className={`grid gap-5 sm:grid-cols-2 lg:grid-cols-3 ${boxCategoryListing || retailCategoryListing ? "items-stretch" : ""}`}
+        className={`grid gap-5 sm:grid-cols-2 lg:grid-cols-3 ${boxCategoryListing || retailCategoryListing || retailBranchListing ? "items-stretch" : ""}`}
       >
         {nodes.slice(0, visible).map((child) => (
           <CatalogCard
@@ -281,11 +290,16 @@ const ProgressiveCards: React.FC<{
                   ? labelCardListImage(child, ancestors)
                   : retailCategoryListing && child.slug
                     ? retailCategoryListImage(child.slug)
-                    : undefined
+                    : retailBranchListing
+                      ? retailCardListImage(child, ancestors)
+                      : undefined
             }
             imageFit="cover"
             boxCategoryListing={
-              boxCategoryListing || labelCategoryListing || retailCategoryListing
+              boxCategoryListing ||
+              labelCategoryListing ||
+              retailCategoryListing ||
+              retailBranchListing
             }
           />
         ))}
@@ -539,6 +553,10 @@ export const CatalogNodePage: React.FC = () => {
             node.slug === "labels-stickers" || isLabelsStickersBranch(ancestors)
           }
           retailCategoryListing={node.slug === "retail-ecommerce-supplies"}
+          retailBranchListing={
+            isRetailEcommerceBranch(ancestors) &&
+            node.slug !== "retail-ecommerce-supplies"
+          }
         />
       ) : (
         <LeafDetails node={node} />
