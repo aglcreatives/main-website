@@ -3,6 +3,7 @@ import express from 'express';
 import nodemailer from 'nodemailer';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { ROBOTS_TXT, buildSitemapXml } from './src/seo/sitemap.ts';
 
 const app = express();
 const port = Number(process.env.PORT || 3001);
@@ -101,6 +102,17 @@ app.use((error: unknown, _req: express.Request, res: express.Response, _next: ex
 // API routes above remain available, while React Router handles page routing.
 const root = path.dirname(fileURLToPath(import.meta.url));
 const distDirectory = path.join(root, 'dist');
+
+app.get('/sitemap.xml', (_req, res) => {
+  res.type('application/xml');
+  res.send(buildSitemapXml());
+});
+
+app.get('/robots.txt', (_req, res) => {
+  res.type('text/plain');
+  res.send(ROBOTS_TXT);
+});
+
 app.use(express.static(distDirectory));
 app.get('*', (_req, res) => res.sendFile(path.join(distDirectory, 'index.html')));
 
