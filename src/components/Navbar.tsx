@@ -1,6 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion, AnimatePresence, useReducedMotion } from 'motion/react';
+import { entranceTransition } from '../motion/presets';
+import { useHomeFirstVisit } from '../motion/useHomeFirstVisit';
 import { ArrowRight, Menu, X, Sparkles, Zap } from 'lucide-react';
 import { AglLogo } from './AglLogo';
 import { NavItem } from '../types';
@@ -17,7 +19,7 @@ const NAV_ITEMS: NavItem[] = [
   { label: 'Process', href: '/#process' },
   { label: 'Portfolio', href: '/#portfolio' },
   { label: 'Testimonials', href: '/#testimonials' },
-  { label: 'Contact', href: '/#contact' },
+  { label: 'Contact', href: '/contact' },
 ];
 
 export const Navbar: React.FC<NavbarProps> = ({ onOpenQuoteModal }) => {
@@ -25,6 +27,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuoteModal }) => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const location = useLocation();
   const navigate = useNavigate();
+  const reduceMotion = useReducedMotion();
+  const { isFirstVisit } = useHomeFirstVisit();
+  const homeEntrance = location.pathname === '/' && isFirstVisit && !reduceMotion;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -86,8 +91,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuoteModal }) => {
 
   return (
     <>
-      <header
+      <motion.header
         id="navbar"
+        initial={homeEntrance ? { y: -24, opacity: 0 } : false}
+        animate={{ y: 0, opacity: 1 }}
+        transition={entranceTransition(homeEntrance ? 0.05 : 0)}
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
           isScrolled
             ? 'bg-[#0A1930]/95 backdrop-blur-md border-b border-[#FF9933]/25 shadow-[0_12px_40px_rgba(10,25,48,0.35)] py-5'
@@ -120,7 +128,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuoteModal }) => {
             {NAV_ITEMS.map((item) => {
               const isProductsRoute = item.href === '/products' && location.pathname.startsWith('/products');
               const isAboutRoute = item.href === '/about' && location.pathname === '/about';
+              const isContactRoute =
+                item.href === '/contact' && location.pathname === '/contact';
               const isHomeActive = item.href === '/' && location.pathname === '/' && !location.hash;
+              const isRouteActive =
+                isProductsRoute || isAboutRoute || isContactRoute || isHomeActive;
 
               return (
                 <button
@@ -130,7 +142,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuoteModal }) => {
                   onClick={() => handleNavClick(item.href)}
                   className={`relative px-3.5 py-2 text-sm font-medium transition-colors duration-200 group rounded-full cursor-pointer flex items-center gap-1.5 ${
                     isScrolled || location.pathname !== '/'
-                      ? isProductsRoute || isAboutRoute || isHomeActive
+                      ? isRouteActive
                         ? 'text-[#FF9933] bg-white/10 font-semibold'
                         : 'text-slate-200 hover:text-white hover:bg-white/10'
                       : isHomeActive
@@ -151,7 +163,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuoteModal }) => {
                   <span
                     className={`absolute bottom-1 left-1/2 -translate-x-1/2 w-0 h-[2px] rounded-full transition-all duration-300 group-hover:w-4 ${
                       'bg-[#FF9933]'
-                    } ${isProductsRoute || isAboutRoute || isHomeActive ? 'w-4' : ''}`}
+                    } ${isRouteActive ? 'w-4' : ''}`}
                   />
                 </button>
               );
@@ -191,7 +203,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuoteModal }) => {
             </button>
           </div>
         </div>
-      </header>
+      </motion.header>
 
       {/* Mobile Full-Screen Overlay Menu */}
       <AnimatePresence>

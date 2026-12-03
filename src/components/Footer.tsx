@@ -11,6 +11,8 @@ import {
   Twitter,
 } from "lucide-react";
 import { AglLogo } from "./AglLogo";
+import { SiteCredit } from "./SiteCredit";
+import { ScrollReveal } from "../motion";
 import { readApiResult } from "../lib/api";
 
 interface FooterProps {
@@ -152,6 +154,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenQuoteModal }) => {
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 pt-16 sm:pt-20 pb-12">
+        <ScrollReveal>
         {/* TOP ROW: Logo, Tagline & 1-Line Brand Blurb */}
         <div className="pb-12 border-b border-white/10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
           <div className="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
@@ -246,8 +249,9 @@ export const Footer: React.FC<FooterProps> = ({ onOpenQuoteModal }) => {
 
           {/* Column 2: Packaging Formats & Products (3 cols on desktop) */}
           <div className="lg:col-span-3">
-            <h3 className="text-xs font-bold font-mono uppercase tracking-widest text-[#FF9933] mb-4">
-              Packaging Formats
+            <h3 className="text-xs font-bold font-mono uppercase tracking-widest text-[#FF9933] mb-4 flex flex-wrap gap-x-1.5">
+              <span>Packaging</span>
+              <span>Formats</span>
             </h3>
             <ul className="space-y-2.5 text-sm text-slate-300">
               <li>
@@ -343,10 +347,10 @@ export const Footer: React.FC<FooterProps> = ({ onOpenQuoteModal }) => {
                   Contact Number
                 </span>
                 <a
-                  href="tel:+917982214262"
+                  href="tel:+918810664797"
                   className="text-white font-medium hover:text-[#FF9933] transition-colors block"
                 >
-                  +91 7982214262
+                  +91 8810664797
                 </a>
                 <span className="text-slate-400 text-xs block mt-0.5">
                   Mon–Sat, 10:00 AM – 6:00 PM IST
@@ -357,7 +361,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenQuoteModal }) => {
                   WhatsApp Instant Support
                 </span>
                 <a
-                  href="https://wa.me/917982214262?text=Hi%20AGL%20Creatives,%20I'd%20like%20to%20discuss%20a%20printing%20or%20packaging%20project."
+                  href="https://wa.me/918810664797?text=Hi%20AGL%20Creatives,%20I'd%20like%20to%20discuss%20a%20printing%20or%20packaging%20project."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-[#FF9933] hover:underline transition-colors text-xs inline-flex items-center gap-1 font-medium"
@@ -432,15 +436,20 @@ export const Footer: React.FC<FooterProps> = ({ onOpenQuoteModal }) => {
             </button>
           </div>
         </div>
+        </ScrollReveal>
 
+        <ScrollReveal delay={0.06}>
         {/* BOTTOM BAR: Copyright Left, Social Icons Right */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4">
-          <div className="flex items-center gap-2 text-center sm:text-left">
-            <span>© 2026 AGL Creatives. All Rights Reserved.</span>
-            <span className="hidden md:inline text-white/30">•</span>
-            <span className="hidden md:inline text-[#FF9933] font-mono font-bold tracking-wider">
-              DESIGN • PRINT • PACK
-            </span>
+          <div className="flex flex-col items-center gap-1 text-center sm:items-start sm:text-left">
+            <div className="flex flex-wrap items-center justify-center gap-2 sm:justify-start">
+              <span>© 2026 AGL Creatives. All Rights Reserved.</span>
+              <span className="hidden md:inline text-white/30">•</span>
+              <span className="hidden md:inline text-[#FF9933] font-mono font-bold tracking-wider">
+                DESIGN • PRINT • PACK
+              </span>
+            </div>
+            <SiteCredit />
           </div>
 
           {/* Social icons */}
@@ -483,6 +492,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenQuoteModal }) => {
             })}
           </div>
         </div>
+        </ScrollReveal>
       </div>
     </footer>
   );

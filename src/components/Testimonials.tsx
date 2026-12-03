@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { motion, AnimatePresence, useReducedMotion } from 'motion/react';
+import { RevealFromBottom } from '../motion';
 import { Star, ChevronLeft, ChevronRight, Quote, Sparkles, Building2, CheckCircle2 } from 'lucide-react';
 
 export interface Testimonial {
@@ -154,23 +155,32 @@ export const Testimonials: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-14 sm:mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FF9933]/15 border border-[#FF9933]/30 text-[#0A1930] text-xs font-bold uppercase tracking-widest mb-3">
-            <Sparkles className="w-3.5 h-3.5 text-[#FF9933]" />
-            <span>CLIENT LOVE</span>
-          </div>
+          <RevealFromBottom className="flex justify-center mb-3" rise={20}>
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FF9933]/15 border border-[#FF9933]/30 text-[#0A1930] text-xs font-bold uppercase tracking-widest">
+              <Sparkles className="w-3.5 h-3.5 text-[#FF9933]" />
+              <span>CLIENT LOVE</span>
+            </div>
+          </RevealFromBottom>
 
-          <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0A1930] tracking-tight">
-            What Our Clients Say
-          </h2>
+          <RevealFromBottom rise={32}>
+            <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0A1930] tracking-tight">
+              What Our Clients Say
+            </h2>
+          </RevealFromBottom>
 
-          <p className="text-sm sm:text-base text-[#161B22]/75 mt-3 max-w-xl mx-auto leading-relaxed">
-            Read what brand owners, founders, and packaging managers say about working with AGL Creatives.
-          </p>
+          <RevealFromBottom className="mt-3" rise={26}>
+            <p className="text-sm sm:text-base text-[#161B22]/75 max-w-xl mx-auto leading-relaxed">
+              Read what brand owners, founders, and packaging managers say about working with AGL Creatives.
+            </p>
+          </RevealFromBottom>
         </div>
 
-        {/* Carousel Container (Coverflow Feel on Desktop, Single Slide with Swipe on Mobile) */}
-        <div
+        <RevealFromBottom
           className="relative w-full max-w-5xl mx-auto min-h-[380px] sm:min-h-[360px] flex items-center justify-center"
+          rise={36}
+        >
+        <div
+          className="relative w-full flex items-center justify-center"
           onTouchStart={handleTouchStart}
           onTouchEnd={handleTouchEnd}
         >
@@ -276,9 +286,9 @@ export const Testimonials: React.FC = () => {
             })}
           </div>
         </div>
+        </RevealFromBottom>
 
-        {/* Carousel Controls: Arrows + Dots */}
-        <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row items-center justify-center gap-6">
+        <RevealFromBottom className="mt-8 sm:mt-10 flex flex-col sm:flex-row items-center justify-center gap-6" rise={24}>
           {/* Left / Right Nav Buttons */}
           <div className="flex items-center gap-3">
             <button
@@ -326,7 +336,7 @@ export const Testimonials: React.FC = () => {
           <span className="text-[11px] font-mono text-[#12295A]/60">
             {currentIndex + 1} / {total} — AUTO-ADVANCING (PAUSES ON HOVER)
           </span>
-        </div>
+        </RevealFromBottom>
       </div>
     </section>
   );

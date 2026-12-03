@@ -1,6 +1,16 @@
 import React, { useState } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion, AnimatePresence, useReducedMotion } from 'motion/react';
+import { RevealFromBottom } from '../motion';
+import {
+  revealSnapTransition,
+  useRevealFromBottom,
+} from '../motion/useRevealFromBottom';
 import { PenTool, Printer, Package, CheckCircle2, ArrowRight, Sparkles, ChevronDown } from 'lucide-react';
+
+function entranceOffsetX(): number {
+  if (typeof window === 'undefined') return -360;
+  return -Math.min(window.innerWidth * 0.55, 520);
+}
 
 interface ServiceDiscipline {
   id: string;
@@ -65,18 +75,304 @@ const DISCIPLINES: ServiceDiscipline[] = [
   },
 ];
 
+const TRANSITION_DURATION = '500ms';
+const TRANSITION_EASING = 'cubic-bezier(0.22, 1, 0.36, 1)';
+const REVEAL_INTERACTIVE_THRESHOLD = 0.12;
+
+interface DesktopServicePanelProps {
+  discipline: ServiceDiscipline;
+  isHovered: boolean;
+  off: number;
+  onActivate: () => void;
+  onOpenQuoteModal: () => void;
+}
+
+const DesktopServicePanel: React.FC<DesktopServicePanelProps> = ({
+  discipline,
+  isHovered,
+  off,
+  onActivate,
+  onOpenQuoteModal,
+}) => {
+  const reduceMotion = useReducedMotion();
+  const { ref, progress } = useRevealFromBottom<HTMLDivElement>();
+  const p = reduceMotion ? 1 : progress;
+  const revealed = p > REVEAL_INTERACTIVE_THRESHOLD;
+
+  return (
+    <motion.div
+      ref={ref}
+      key={discipline.id}
+      id={`service-panel-${discipline.taglineWord.toLowerCase()}`}
+      role="region"
+      aria-label={`${discipline.title} - ${discipline.taglineWord}`}
+      aria-expanded={isHovered}
+      tabIndex={revealed ? 0 : -1}
+      onMouseEnter={() => {
+        if (revealed) onActivate();
+      }}
+      onClick={() => {
+        if (revealed) onActivate();
+      }}
+      onFocus={() => {
+        if (revealed) onActivate();
+      }}
+      initial={false}
+      animate={{
+        opacity: p,
+        x: off * (1 - p),
+      }}
+      transition={revealSnapTransition}
+      style={{
+        flex: isHovered ? 2.35 : 1,
+        transition: `flex ${TRANSITION_DURATION} ${TRANSITION_EASING}, background-color ${TRANSITION_DURATION} ${TRANSITION_EASING}, border-color ${TRANSITION_DURATION} ${TRANSITION_EASING}, box-shadow ${TRANSITION_DURATION} ${TRANSITION_EASING}`,
+        visibility: p > 0.02 ? 'visible' : 'hidden',
+        pointerEvents: p < 0.06 ? 'none' : undefined,
+      }}
+      className={`relative rounded-3xl p-7 xl:p-8 flex flex-col justify-between overflow-hidden cursor-pointer border min-w-0 select-none outline-none focus-visible:ring-2 focus-visible:ring-[#FF9933] ${
+        isHovered
+          ? 'bg-gradient-to-b from-[#4B7668]/95 via-[#31574F]/95 to-[#23433E] border-[#FFB35C] shadow-[0_20px_50px_rgba(18,61,53,0.45),inset_0_0_24px_rgba(255,179,92,0.14)]'
+          : 'bg-[#173B35]/65 border-white/15 hover:border-[#FFB35C]/50'
+      }`}
+    >
+      <div className="relative z-10">
+        <div className="flex items-center justify-between mb-5">
+          <div
+            style={{
+              transition: `background-color ${TRANSITION_DURATION} ${TRANSITION_EASING}, border-color ${TRANSITION_DURATION} ${TRANSITION_EASING}`,
+            }}
+            className={`w-13 h-13 rounded-2xl flex items-center justify-center shrink-0 ${
+              isHovered
+                ? 'bg-[#FF9933]/20 border border-[#FF9933]/50'
+                : 'bg-white/10 border border-white/15'
+            }`}
+          >
+            {discipline.icon}
+          </div>
+
+          <div className="flex items-center gap-1.5 text-[11px] font-mono text-slate-400 shrink-0">
+            <span>DISCIPLINE</span>
+            <span className="text-[#FF9933] font-bold">{discipline.number}</span>
+          </div>
+        </div>
+
+        <span className="font-heading text-xs font-bold tracking-[0.25em] text-[#FF9933] uppercase block mb-1">
+          {discipline.taglineWord}
+        </span>
+        <h3 className="font-heading text-2xl xl:text-3xl font-bold text-white tracking-tight leading-tight mb-2.5">
+          {discipline.title}
+        </h3>
+
+        <p className="text-sm font-medium text-slate-200 leading-snug">
+          {discipline.tagline}
+        </p>
+
+        <div
+          style={{
+            gridTemplateRows: isHovered ? '1fr' : '0fr',
+            opacity: isHovered ? 1 : 0,
+            transition: `grid-template-rows ${TRANSITION_DURATION} ${TRANSITION_EASING}, opacity ${TRANSITION_DURATION} ${TRANSITION_EASING}`,
+          }}
+          className="grid"
+        >
+          <div className="overflow-hidden min-h-0">
+            <div
+              style={{
+                transform: isHovered ? 'translateY(0)' : 'translateY(12px)',
+                transition: `transform ${TRANSITION_DURATION} ${TRANSITION_EASING}`,
+              }}
+              className="space-y-4 pt-3.5"
+            >
+              <p className="text-sm text-slate-300 leading-relaxed font-normal">
+                {discipline.description}
+              </p>
+
+              <div className="space-y-2.5 pt-3.5 border-t border-white/10">
+                <span className="text-[10px] font-bold uppercase tracking-wider text-[#FF9933] font-mono block">
+                  Key Deliverables
+                </span>
+                {discipline.bulletItems.map((item, bIdx) => (
+                  <div key={bIdx} className="flex items-center gap-2.5 text-xs text-slate-200 font-medium">
+                    <div className="w-4 h-4 rounded-full bg-[#FF9933]/20 flex items-center justify-center text-[#FF9933] shrink-0">
+                      <CheckCircle2 className="w-3 h-3" />
+                    </div>
+                    <span className="truncate">{item}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          style={{
+            gridTemplateRows: isHovered ? '0fr' : '1fr',
+            opacity: isHovered ? 0 : 1,
+            transition: `grid-template-rows ${TRANSITION_DURATION} ${TRANSITION_EASING}, opacity ${TRANSITION_DURATION} ${TRANSITION_EASING}`,
+          }}
+          className="grid"
+        >
+          <div className="overflow-hidden min-h-0">
+            <div className="pt-4 mt-3 border-t border-white/10">
+              <span className="text-xs text-slate-400 font-mono flex items-center gap-2 group-hover:text-[#FF9933] transition-colors">
+                <span>Explore discipline</span>
+                <ArrowRight className="w-3.5 h-3.5 text-[#FF9933]" />
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div className="relative z-10 pt-5 border-t border-white/10 flex items-center justify-between mt-4 gap-3">
+        <span className="text-[11px] font-mono text-slate-400 truncate">
+          {discipline.specs}
+        </span>
+
+        <button
+          type="button"
+          tabIndex={isHovered ? 0 : -1}
+          onClick={(e) => {
+            e.stopPropagation();
+            onOpenQuoteModal();
+          }}
+          style={{
+            opacity: isHovered ? 1 : 0,
+            transform: isHovered ? 'translateX(0)' : 'translateX(8px)',
+            pointerEvents: isHovered ? 'auto' : 'none',
+            transition: `opacity ${TRANSITION_DURATION} ${TRANSITION_EASING}, transform ${TRANSITION_DURATION} ${TRANSITION_EASING}`,
+          }}
+          className="inline-flex items-center gap-1.5 text-xs font-bold px-4 py-2 rounded-xl bg-[#FF9933] text-[#0A1930] hover:bg-[#FFB35C] transition-colors shadow-sm cursor-pointer shrink-0"
+        >
+          <span>Inquire {discipline.taglineWord}</span>
+          <ArrowRight className="w-3.5 h-3.5" />
+        </button>
+      </div>
+    </motion.div>
+  );
+};
+
+interface MobileServiceAccordionProps {
+  discipline: ServiceDiscipline;
+  isOpen: boolean;
+  off: number;
+  onToggle: () => void;
+  onOpenQuoteModal: () => void;
+}
+
+const MobileServiceAccordion: React.FC<MobileServiceAccordionProps> = ({
+  discipline,
+  isOpen,
+  off,
+  onToggle,
+  onOpenQuoteModal,
+}) => {
+  const reduceMotion = useReducedMotion();
+  const { ref, progress } = useRevealFromBottom<HTMLDivElement>();
+  const p = reduceMotion ? 1 : progress;
+
+  return (
+    <motion.div
+      ref={ref}
+      id={`tablet-mobile-service-card-${discipline.taglineWord.toLowerCase()}`}
+      initial={false}
+      animate={{
+        opacity: p,
+        x: off * (1 - p),
+      }}
+      transition={revealSnapTransition}
+      style={{
+        visibility: p > 0.02 ? 'visible' : 'hidden',
+      }}
+      className={`rounded-2xl sm:rounded-3xl border transition-colors duration-300 overflow-hidden ${
+        isOpen
+          ? 'bg-gradient-to-b from-[#4B7668] to-[#23433E] border-[#FFB35C] shadow-lg'
+          : 'bg-[#173B35]/70 border-white/15 hover:border-[#FFB35C]/50'
+      }`}
+    >
+      <button
+        type="button"
+        onClick={onToggle}
+        className="w-full p-5 sm:p-6 text-left flex items-center justify-between gap-4 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF9933]"
+        aria-expanded={isOpen}
+      >
+        <div className="flex items-center gap-3.5 sm:gap-4">
+          <div className="w-12 h-12 rounded-xl bg-[#FF9933]/15 border border-[#FF9933]/30 flex items-center justify-center shrink-0">
+            {discipline.icon}
+          </div>
+          <div>
+            <span className="text-[10px] sm:text-xs font-bold tracking-[0.2em] text-[#FF9933] uppercase block font-mono">
+              {discipline.number} • {discipline.taglineWord}
+            </span>
+            <h3 className="font-heading text-xl sm:text-2xl font-bold text-white leading-tight mt-0.5">
+              {discipline.title}
+            </h3>
+          </div>
+        </div>
+
+        <div
+          className={`w-9 h-9 rounded-full border flex items-center justify-center shrink-0 transition-transform duration-300 ${
+            isOpen
+              ? 'border-[#FF9933] bg-[#FF9933]/20 text-[#FF9933] rotate-180'
+              : 'border-white/20 text-slate-300'
+          }`}
+        >
+          <ChevronDown className="w-4 h-4" />
+        </div>
+      </button>
+
+      <AnimatePresence initial={false}>
+        {isOpen && (
+          <motion.div
+            key="mobile-accordion-body"
+            initial={{ height: 0, opacity: 0 }}
+            animate={{ height: 'auto', opacity: 1 }}
+            exit={{ height: 0, opacity: 0 }}
+            transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+            className="overflow-hidden"
+          >
+            <div className="p-5 sm:p-6 pt-0 border-t border-white/10 space-y-4">
+              <p className="text-xs sm:text-sm text-slate-200 leading-relaxed mt-3">
+                {discipline.description}
+              </p>
+
+              <div className="space-y-2 pt-2">
+                <span className="text-[10px] font-bold uppercase tracking-wider text-[#FF9933] font-mono block">
+                  Key Deliverables
+                </span>
+                {discipline.bulletItems.map((item, bIdx) => (
+                  <div key={bIdx} className="flex items-center gap-2 text-xs sm:text-sm text-slate-200">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-[#FF9933] shrink-0" />
+                    <span>{item}</span>
+                  </div>
+                ))}
+              </div>
+
+              <div className="pt-3">
+                <button
+                  type="button"
+                  onClick={onOpenQuoteModal}
+                  className="w-full py-3 rounded-xl bg-[#FF9933] text-[#0A1930] font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md active:scale-98 transition-transform cursor-pointer"
+                >
+                  <span>Get a Quote for {discipline.taglineWord}</span>
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+              </div>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </motion.div>
+  );
+};
+
 interface ServicesProps {
   onOpenQuoteModal: () => void;
 }
 
-// Deliberate, premium ease-out-expo timing configuration
-const TRANSITION_DURATION = '500ms';
-const TRANSITION_EASING = 'cubic-bezier(0.22, 1, 0.36, 1)';
-
 export const Services: React.FC<ServicesProps> = ({ onOpenQuoteModal }) => {
-  // Desktop active hovered panel: default to index 0 (DESIGN)
+  const off = entranceOffsetX();
+
   const [activeDesktopIndex, setActiveDesktopIndex] = useState<number>(0);
-  // Tablet/Mobile accordion active index: starts with 0 (DESIGN) open by default
   const [activeAccordionIndex, setActiveAccordionIndex] = useState<number>(0);
 
   const toggleAccordion = (index: number) => {
@@ -105,38 +401,23 @@ export const Services: React.FC<ServicesProps> = ({ onOpenQuoteModal }) => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
-        {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-14 sm:mb-20">
-          <motion.div
-            initial={{ opacity: 0, y: -10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5 }}
-            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FF9933]/15 border border-[#FF9933]/30 text-[#FF9933] text-xs font-bold uppercase tracking-widest mb-4 shadow-sm"
-          >
-            <Sparkles className="w-3.5 h-3.5" />
-            <span>WHAT WE DO</span>
-          </motion.div>
-
-          <motion.h2
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.55, delay: 0.1 }}
-            className="font-heading text-3xl sm:text-5xl lg:text-6xl font-bold text-[#FAF7F2] tracking-tight leading-[1.1]"
-          >
-            What We Do: Design, Print &amp; Pack
-          </motion.h2>
-
-          <motion.p
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.55, delay: 0.2 }}
-            className="text-slate-300 text-base sm:text-lg mt-4 max-w-2xl mx-auto leading-relaxed font-normal"
-          >
-            We handle your packaging from the first design proof to printing and final assembly, all under one roof.
-          </motion.p>
+          <RevealFromBottom className="flex justify-center mb-4" rise={22}>
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FF9933]/15 border border-[#FF9933]/30 text-[#FF9933] text-xs font-bold uppercase tracking-widest shadow-sm">
+              <Sparkles className="w-3.5 h-3.5" />
+              <span>WHAT WE DO</span>
+            </div>
+          </RevealFromBottom>
+          <RevealFromBottom rise={40}>
+            <h2 className="font-heading text-3xl sm:text-5xl lg:text-6xl font-bold text-[#FAF7F2] tracking-tight leading-[1.1]">
+              What We Do: Design, Print &amp; Pack
+            </h2>
+          </RevealFromBottom>
+          <RevealFromBottom className="mt-4" rise={32}>
+            <p className="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed font-normal">
+              We handle your packaging from the first design proof to printing and final assembly, all under one roof.
+            </p>
+          </RevealFromBottom>
         </div>
 
         {/* ---------------------------------------------------- */}
@@ -144,152 +425,16 @@ export const Services: React.FC<ServicesProps> = ({ onOpenQuoteModal }) => {
         {/* ---------------------------------------------------- */}
         <div className="hidden lg:block w-full">
           <div className="flex gap-6 min-h-[550px] lg:h-[580px] w-full items-stretch">
-            {DISCIPLINES.map((discipline, idx) => {
-              const isHovered = activeDesktopIndex === idx;
-
-              return (
-                <div
-                  key={discipline.id}
-                  id={`service-panel-${discipline.taglineWord.toLowerCase()}`}
-                  role="region"
-                  aria-label={`${discipline.title} - ${discipline.taglineWord}`}
-                  aria-expanded={isHovered}
-                  tabIndex={0}
-                  onMouseEnter={() => setActiveDesktopIndex(idx)}
-                  onClick={() => setActiveDesktopIndex(idx)}
-                  onFocus={() => setActiveDesktopIndex(idx)}
-                  style={{
-                    flex: isHovered ? 2.35 : 1,
-                    transition: `flex ${TRANSITION_DURATION} ${TRANSITION_EASING}, background-color ${TRANSITION_DURATION} ${TRANSITION_EASING}, border-color ${TRANSITION_DURATION} ${TRANSITION_EASING}, box-shadow ${TRANSITION_DURATION} ${TRANSITION_EASING}`,
-                  }}
-                  className={`relative rounded-3xl p-7 xl:p-8 flex flex-col justify-between overflow-hidden cursor-pointer border min-w-0 select-none outline-none focus-visible:ring-2 focus-visible:ring-[#FF9933] ${
-                    isHovered
-                    ? 'bg-gradient-to-b from-[#4B7668]/95 via-[#31574F]/95 to-[#23433E] border-[#FFB35C] shadow-[0_20px_50px_rgba(18,61,53,0.45),inset_0_0_24px_rgba(255,179,92,0.14)]'
-                      : 'bg-[#173B35]/65 border-white/15 hover:border-[#FFB35C]/50'
-                  }`}
-                >
-                  {/* Panel Top: Icon, Tagline Word & Title */}
-                  <div className="relative z-10">
-                    {/* Header: Icon & Discipline Number */}
-                    <div className="flex items-center justify-between mb-5">
-                      <div
-                        style={{
-                          transition: `background-color ${TRANSITION_DURATION} ${TRANSITION_EASING}, border-color ${TRANSITION_DURATION} ${TRANSITION_EASING}`,
-                        }}
-                        className={`w-13 h-13 rounded-2xl flex items-center justify-center shrink-0 ${
-                          isHovered
-                            ? 'bg-[#FF9933]/20 border border-[#FF9933]/50'
-                            : 'bg-white/10 border border-white/15'
-                        }`}
-                      >
-                        {discipline.icon}
-                      </div>
-
-                      <div className="flex items-center gap-1.5 text-[11px] font-mono text-slate-400 shrink-0">
-                        <span>DISCIPLINE</span>
-                        <span className="text-[#FF9933] font-bold">{discipline.number}</span>
-                      </div>
-                    </div>
-
-                    {/* Tagline Word & Title */}
-                    <span className="font-heading text-xs font-bold tracking-[0.25em] text-[#FF9933] uppercase block mb-1">
-                      {discipline.taglineWord}
-                    </span>
-                    <h3 className="font-heading text-2xl xl:text-3xl font-bold text-white tracking-tight leading-tight mb-2.5">
-                      {discipline.title}
-                    </h3>
-
-                    {/* Short Summary Tagline */}
-                    <p className="text-sm font-medium text-slate-200 leading-snug">
-                      {discipline.tagline}
-                    </p>
-
-                    {/* Expanded Content: Description & Bullets (Smooth Grid reveal synchronized with width) */}
-                    <div
-                      style={{
-                        gridTemplateRows: isHovered ? '1fr' : '0fr',
-                        opacity: isHovered ? 1 : 0,
-                        transition: `grid-template-rows ${TRANSITION_DURATION} ${TRANSITION_EASING}, opacity ${TRANSITION_DURATION} ${TRANSITION_EASING}`,
-                      }}
-                      className="grid"
-                    >
-                      <div className="overflow-hidden min-h-0">
-                        <div
-                          style={{
-                            transform: isHovered ? 'translateY(0)' : 'translateY(12px)',
-                            transition: `transform ${TRANSITION_DURATION} ${TRANSITION_EASING}`,
-                          }}
-                          className="space-y-4 pt-3.5"
-                        >
-                          <p className="text-sm text-slate-300 leading-relaxed font-normal">
-                            {discipline.description}
-                          </p>
-
-                          <div className="space-y-2.5 pt-3.5 border-t border-white/10">
-                            <span className="text-[10px] font-bold uppercase tracking-wider text-[#FF9933] font-mono block">
-                              Key Deliverables
-                            </span>
-                            {discipline.bulletItems.map((item, bIdx) => (
-                              <div key={bIdx} className="flex items-center gap-2.5 text-xs text-slate-200 font-medium">
-                                <div className="w-4 h-4 rounded-full bg-[#FF9933]/20 flex items-center justify-center text-[#FF9933] shrink-0">
-                                  <CheckCircle2 className="w-3 h-3" />
-                                </div>
-                                <span className="truncate">{item}</span>
-                              </div>
-                            ))}
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-
-                    {/* Collapsed Hint: Reveals smoothly when panel contracts */}
-                    <div
-                      style={{
-                        gridTemplateRows: isHovered ? '0fr' : '1fr',
-                        opacity: isHovered ? 0 : 1,
-                        transition: `grid-template-rows ${TRANSITION_DURATION} ${TRANSITION_EASING}, opacity ${TRANSITION_DURATION} ${TRANSITION_EASING}`,
-                      }}
-                      className="grid"
-                    >
-                      <div className="overflow-hidden min-h-0">
-                        <div className="pt-4 mt-3 border-t border-white/10">
-                          <span className="text-xs text-slate-400 font-mono flex items-center gap-2 group-hover:text-[#FF9933] transition-colors">
-                            <span>Explore discipline</span>
-                            <ArrowRight className="w-3.5 h-3.5 text-[#FF9933]" />
-                          </span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Panel Bottom: Specs & Action Button */}
-                  <div className="relative z-10 pt-5 border-t border-white/10 flex items-center justify-between mt-4 gap-3">
-                    <span className="text-[11px] font-mono text-slate-400 truncate">
-                      {discipline.specs}
-                    </span>
-
-                    <button
-                      type="button"
-                      tabIndex={isHovered ? 0 : -1}
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        onOpenQuoteModal();
-                      }}
-                      style={{
-                        opacity: isHovered ? 1 : 0,
-                        transform: isHovered ? 'translateX(0)' : 'translateX(8px)',
-                        pointerEvents: isHovered ? 'auto' : 'none',
-                        transition: `opacity ${TRANSITION_DURATION} ${TRANSITION_EASING}, transform ${TRANSITION_DURATION} ${TRANSITION_EASING}`,
-                      }}
-                      className="inline-flex items-center gap-1.5 text-xs font-bold px-4 py-2 rounded-xl bg-[#FF9933] text-[#0A1930] hover:bg-[#FFB35C] transition-colors shadow-sm cursor-pointer shrink-0"
-                    >
-                      <span>Inquire {discipline.taglineWord}</span>
-                      <ArrowRight className="w-3.5 h-3.5" />
-                    </button>
-                  </div>
-                </div>
-              );
-            })}
+            {DISCIPLINES.map((discipline, idx) => (
+              <DesktopServicePanel
+                key={discipline.id}
+                discipline={discipline}
+                isHovered={activeDesktopIndex === idx}
+                off={off}
+                onActivate={() => setActiveDesktopIndex(idx)}
+                onOpenQuoteModal={onOpenQuoteModal}
+              />
+            ))}
           </div>
         </div>
 
@@ -297,96 +442,16 @@ export const Services: React.FC<ServicesProps> = ({ onOpenQuoteModal }) => {
         {/* TABLET & MOBILE TAP-TO-EXPAND ACCORDION (< 1024px)              */}
         {/* ---------------------------------------------------------------- */}
         <div className="flex flex-col gap-4 lg:hidden">
-          {DISCIPLINES.map((discipline, idx) => {
-            const isOpen = activeAccordionIndex === idx;
-
-            return (
-              <div
-                key={discipline.id}
-                id={`tablet-mobile-service-card-${discipline.taglineWord.toLowerCase()}`}
-                className={`rounded-2xl sm:rounded-3xl border transition-colors duration-300 overflow-hidden ${
-                  isOpen
-                    ? 'bg-gradient-to-b from-[#4B7668] to-[#23433E] border-[#FFB35C] shadow-lg'
-                    : 'bg-[#173B35]/70 border-white/15 hover:border-[#FFB35C]/50'
-                }`}
-              >
-                {/* Accordion Trigger Header */}
-                <button
-                  type="button"
-                  onClick={() => toggleAccordion(idx)}
-                  className="w-full p-5 sm:p-6 text-left flex items-center justify-between gap-4 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF9933]"
-                  aria-expanded={isOpen}
-                >
-                  <div className="flex items-center gap-3.5 sm:gap-4">
-                    <div className="w-12 h-12 rounded-xl bg-[#FF9933]/15 border border-[#FF9933]/30 flex items-center justify-center shrink-0">
-                      {discipline.icon}
-                    </div>
-                    <div>
-                      <span className="text-[10px] sm:text-xs font-bold tracking-[0.2em] text-[#FF9933] uppercase block font-mono">
-                        {discipline.number} • {discipline.taglineWord}
-                      </span>
-                      <h3 className="font-heading text-xl sm:text-2xl font-bold text-white leading-tight mt-0.5">
-                        {discipline.title}
-                      </h3>
-                    </div>
-                  </div>
-
-                  <div
-                    className={`w-9 h-9 rounded-full border flex items-center justify-center shrink-0 transition-transform duration-300 ${
-                      isOpen
-                        ? 'border-[#FF9933] bg-[#FF9933]/20 text-[#FF9933] rotate-180'
-                        : 'border-white/20 text-slate-300'
-                    }`}
-                  >
-                    <ChevronDown className="w-4 h-4" />
-                  </div>
-                </button>
-
-                {/* Accordion Body with Smooth Height Animation */}
-                <AnimatePresence initial={false}>
-                  {isOpen && (
-                    <motion.div
-                      key="mobile-accordion-body"
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: 'auto', opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-                      className="overflow-hidden"
-                    >
-                      <div className="p-5 sm:p-6 pt-0 border-t border-white/10 space-y-4">
-                        <p className="text-xs sm:text-sm text-slate-200 leading-relaxed mt-3">
-                          {discipline.description}
-                        </p>
-
-                        <div className="space-y-2 pt-2">
-                          <span className="text-[10px] font-bold uppercase tracking-wider text-[#FF9933] font-mono block">
-                            Key Deliverables
-                          </span>
-                          {discipline.bulletItems.map((item, bIdx) => (
-                            <div key={bIdx} className="flex items-center gap-2 text-xs sm:text-sm text-slate-200">
-                              <CheckCircle2 className="w-3.5 h-3.5 text-[#FF9933] shrink-0" />
-                              <span>{item}</span>
-                            </div>
-                          ))}
-                        </div>
-
-                        <div className="pt-3">
-                          <button
-                            type="button"
-                            onClick={onOpenQuoteModal}
-                            className="w-full py-3 rounded-xl bg-[#FF9933] text-[#0A1930] font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md active:scale-98 transition-transform cursor-pointer"
-                          >
-                            <span>Get a Quote for {discipline.taglineWord}</span>
-                            <ArrowRight className="w-4 h-4" />
-                          </button>
-                        </div>
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
-              </div>
-            );
-          })}
+          {DISCIPLINES.map((discipline, idx) => (
+            <MobileServiceAccordion
+              key={discipline.id}
+              discipline={discipline}
+              isOpen={activeAccordionIndex === idx}
+              off={off}
+              onToggle={() => toggleAccordion(idx)}
+              onOpenQuoteModal={onOpenQuoteModal}
+            />
+          ))}
         </div>
 
       </div>

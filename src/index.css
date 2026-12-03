@@ -126,9 +126,82 @@ div[id="why-agl"] {
   animation: catalog-image-shimmer 1.8s ease-in-out infinite;
 }
 
+@keyframes trevyk-teal-gradient-flow {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes trevyk-teal-blob-drift-a {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(6%, -4%) scale(1.06);
+  }
+}
+
+@keyframes trevyk-teal-blob-drift-b {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(-5%, 5%) scale(1.04);
+  }
+}
+
+@keyframes trevyk-teal-blob-drift-c {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(4%, 8%) scale(0.97);
+  }
+}
+
+.trevyk-teal-flow-base {
+  background: linear-gradient(
+    125deg,
+    #173b35 0%,
+    #31574f 32%,
+    #3a6a5f 55%,
+    #264a44 78%,
+    #31574f 100%
+  );
+  background-size: 220% 220%;
+  animation: trevyk-teal-gradient-flow 22s ease-in-out infinite;
+  opacity: 0.92;
+}
+
+.trevyk-teal-flow-blob-a {
+  animation: trevyk-teal-blob-drift-a 20s ease-in-out infinite;
+}
+
+.trevyk-teal-flow-blob-b {
+  animation: trevyk-teal-blob-drift-b 26s ease-in-out infinite;
+  animation-delay: -4s;
+}
+
+.trevyk-teal-flow-blob-c {
+  animation: trevyk-teal-blob-drift-c 18s ease-in-out infinite;
+  animation-delay: -9s;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .catalog-view-more-label,
   .catalog-image-skeleton {
+    animation: none;
+  }
+
+  .trevyk-teal-flow-base,
+  .trevyk-teal-flow-blob {
     animation: none;
   }
 }

@@ -14,7 +14,7 @@ export const readApiResult = async (response: Response): Promise<ApiResult> => {
   }
 
   if (response.status >= 500) {
-    return { message: 'Our inquiry service is temporarily unavailable. Please call +91 7982214262.' };
+    return { message: 'Our inquiry service is temporarily unavailable. Please call +91 8810664797.' };
   }
 
   return { message: 'We could not process that request. Please try again.' };

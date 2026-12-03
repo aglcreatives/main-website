@@ -1,5 +1,11 @@
 import React from 'react';
 import { motion } from 'motion/react';
+import { RevealFromBottom } from '../motion';
+import {
+  revealSnapTransition,
+  useRevealFromBottom,
+} from '../motion/useRevealFromBottom';
+import { MOTION_EASE } from '../motion/presets';
 import {
   Ruler,
   Layers,
@@ -9,6 +15,8 @@ import {
   ArrowRight,
   Sparkles,
 } from 'lucide-react';
+
+const PROCESS_HEADER_ENTRANCE_S = 1.1;
 
 interface ProcessStep {
   id: number;
@@ -73,18 +81,100 @@ const PROCESS_STEPS: ProcessStep[] = [
   },
 ];
 
+const ProcessStepRow: React.FC<{
+  step: ProcessStep;
+  showLine: boolean;
+}> = ({ step, showLine }) => {
+  const marker = useRevealFromBottom<HTMLDivElement>();
+  const card = useRevealFromBottom<HTMLDivElement>();
+  const line = useRevealFromBottom<HTMLDivElement>();
+
+  return (
+    <div className="relative flex items-start gap-4 sm:gap-6 group">
+      <div className="relative w-10 shrink-0 self-stretch sm:w-12">
+        <div className="relative z-20 flex justify-center pt-4 sm:pt-5">
+          <motion.div
+            ref={marker.ref}
+            initial={false}
+            animate={{
+              opacity: marker.progress,
+              scale: 0.85 + marker.progress * 0.15,
+              y: 16 * (1 - marker.progress),
+            }}
+            transition={revealSnapTransition}
+            style={{
+              visibility: marker.progress > 0.02 ? 'visible' : 'hidden',
+            }}
+          >
+            <div className="flex h-10 w-10 items-center justify-center rounded-full border-2 border-[#FF9933] bg-[#0A1930] font-heading text-sm font-bold text-[#FF9933] shadow-[0_4px_14px_rgba(10,25,48,0.25)] transition-all duration-200 group-hover:scale-105 group-hover:bg-[#12295A] sm:h-12 sm:w-12 sm:text-base">
+              {step.number}
+            </div>
+          </motion.div>
+        </div>
+
+        {showLine && (
+          <motion.div
+            ref={line.ref}
+            className="pointer-events-none absolute left-1/2 top-[3.25rem] bottom-0 w-0.5 -translate-x-1/2 bg-gradient-to-b from-[#FF9933] via-[#2F6FED]/50 to-[#FF9933] sm:top-[3.75rem]"
+            aria-hidden="true"
+            initial={false}
+            animate={{
+              scaleY: line.progress,
+              opacity: line.progress,
+            }}
+            transition={revealSnapTransition}
+            style={{ transformOrigin: 'top center' }}
+          />
+        )}
+      </div>
+
+      <motion.div
+        ref={card.ref}
+        className="min-w-0 flex-1"
+        initial={false}
+        animate={{
+          opacity: card.progress,
+          y: 32 * (1 - card.progress),
+        }}
+        transition={revealSnapTransition}
+      >
+        <div className="bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-7 md:p-8 border border-[#12295A]/10 shadow-[0_4px_20px_rgba(10,25,48,0.04)] group-hover:border-[#FF9933]/50 group-hover:shadow-[0_12px_32px_rgba(10,25,48,0.08)] transition-all duration-300">
+          <div className="flex items-center justify-between gap-3 mb-4">
+            <span className="text-[11px] sm:text-xs font-mono font-bold tracking-wider text-[#2F6FED] uppercase bg-[#2F6FED]/10 border border-[#2F6FED]/20 px-3 py-1 rounded-lg">
+              {step.badge}
+            </span>
+            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#FAF7F2] border border-[#12295A]/10 flex items-center justify-center shadow-2xs shrink-0">
+              {step.icon}
+            </div>
+          </div>
+          <h3 className="font-heading text-lg sm:text-xl md:text-2xl font-bold text-[#0A1930] tracking-tight mb-1">
+            {step.title}
+          </h3>
+          <p className="text-xs sm:text-sm font-semibold text-[#FF9933] mb-3">
+            {step.tagline}
+          </p>
+          <p className="text-sm sm:text-base text-[#161B22]/80 leading-relaxed font-normal">
+            {step.description}
+          </p>
+        </div>
+      </motion.div>
+    </div>
+  );
+};
+
 interface OurProcessProps {
   onOpenQuoteModal: () => void;
 }
 
 export const OurProcess: React.FC<OurProcessProps> = ({ onOpenQuoteModal }) => {
+  const ctaReveal = useRevealFromBottom<HTMLDivElement>();
+
   return (
     <section
       id="process"
       className="relative w-full py-20 sm:py-28 lg:py-32 bg-[#FAF7F2] text-[#161B22] overflow-hidden"
       aria-label="How We Make Your Packaging"
     >
-      {/* Background Decorative Blur Accents */}
       <div
         className="absolute top-1/4 -left-32 w-80 sm:w-96 h-80 sm:h-96 rounded-full bg-[#FF9933]/8 blur-[120px] pointer-events-none -z-10"
         aria-hidden="true"
@@ -95,104 +185,44 @@ export const OurProcess: React.FC<OurProcessProps> = ({ onOpenQuoteModal }) => {
       />
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-16 sm:mb-20">
-          <motion.div
-            initial={{ opacity: 0, y: -10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.4 }}
-            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FF9933]/15 border border-[#FF9933]/30 text-[#0A1930] text-xs font-bold uppercase tracking-widest mb-4 shadow-xs"
-          >
-            <Sparkles className="w-3.5 h-3.5 text-[#FF9933]" />
-            <span>HOW IT WORKS</span>
-          </motion.div>
-
-          <motion.h2
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.1 }}
-            className="font-heading text-3xl sm:text-4xl md:text-5xl font-bold text-[#0A1930] tracking-tight leading-tight"
-          >
-            Our 5-Step Production Process
-          </motion.h2>
-
-          <motion.p
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-base sm:text-lg text-[#161B22]/75 mt-4 leading-relaxed font-normal"
-          >
-            From sizing and sample approval to printing and final delivery, here is how we make your packaging step-by-step.
-          </motion.p>
+          <RevealFromBottom className="flex justify-center mb-4" rise={20}>
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FF9933]/15 border border-[#FF9933]/30 text-[#0A1930] text-xs font-bold uppercase tracking-widest shadow-xs">
+              <Sparkles className="w-3.5 h-3.5 text-[#FF9933]" />
+              <span>HOW IT WORKS</span>
+            </div>
+          </RevealFromBottom>
+          <RevealFromBottom rise={36}>
+            <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-bold text-[#0A1930] tracking-tight leading-tight">
+              Our 5-Step Production Process
+            </h2>
+          </RevealFromBottom>
+          <RevealFromBottom className="mt-4" rise={28}>
+            <p className="text-base sm:text-lg text-[#161B22]/75 leading-relaxed font-normal">
+              From sizing and sample approval to printing and final delivery, here
+              is how we make your packaging step-by-step.
+            </p>
+          </RevealFromBottom>
         </div>
 
-        {/* Vertical Timeline */}
-        <div className="relative pl-12 sm:pl-16 md:pl-20">
-          {/* Continuous Left Vertical Rail */}
-          <div
-            className="absolute left-[20px] sm:left-[24px] top-6 bottom-6 w-0.5 bg-gradient-to-b from-[#FF9933] via-[#2F6FED]/50 to-[#FF9933]"
-            aria-hidden="true"
-          />
-
-          {/* 5 Process Steps */}
-          <div className="space-y-8 sm:space-y-10">
-            {PROCESS_STEPS.map((step) => (
-              <motion.div
-                key={step.id}
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: '-50px' }}
-                transition={{ duration: 0.5, ease: 'easeOut' }}
-                className="relative flex items-start group"
-              >
-                {/* Step Number Marker (Positioned directly on the vertical line) */}
-                <div className="absolute -left-12 sm:-left-16 top-4 sm:top-5 w-10 sm:w-12 flex items-center justify-center z-10">
-                  <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#0A1930] text-[#FF9933] border-2 border-[#FF9933] flex items-center justify-center font-heading font-bold text-sm sm:text-base shadow-[0_4px_14px_rgba(10,25,48,0.25)] group-hover:scale-105 group-hover:bg-[#12295A] transition-all duration-200">
-                    {step.number}
-                  </div>
-                </div>
-
-                {/* Step Content Card */}
-                <div className="w-full bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-7 md:p-8 border border-[#12295A]/10 shadow-[0_4px_20px_rgba(10,25,48,0.04)] group-hover:border-[#FF9933]/50 group-hover:shadow-[0_12px_32px_rgba(10,25,48,0.08)] transition-all duration-300">
-                  {/* Card Top Row: Badge & Static Icon */}
-                  <div className="flex items-center justify-between gap-3 mb-4">
-                    <span className="text-[11px] sm:text-xs font-mono font-bold tracking-wider text-[#2F6FED] uppercase bg-[#2F6FED]/10 border border-[#2F6FED]/20 px-3 py-1 rounded-lg">
-                      {step.badge}
-                    </span>
-
-                    <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#FAF7F2] border border-[#12295A]/10 flex items-center justify-center shadow-2xs shrink-0">
-                      {step.icon}
-                    </div>
-                  </div>
-
-                  {/* Title & Tagline */}
-                  <h3 className="font-heading text-lg sm:text-xl md:text-2xl font-bold text-[#0A1930] tracking-tight mb-1">
-                    {step.title}
-                  </h3>
-
-                  <p className="text-xs sm:text-sm font-semibold text-[#FF9933] mb-3">
-                    {step.tagline}
-                  </p>
-
-                  {/* Body Description */}
-                  <p className="text-sm sm:text-base text-[#161B22]/80 leading-relaxed font-normal">
-                    {step.description}
-                  </p>
-                </div>
-              </motion.div>
-            ))}
-          </div>
+        <div className="relative space-y-8 sm:space-y-10">
+          {PROCESS_STEPS.map((step, index) => (
+            <ProcessStepRow
+              key={step.id}
+              step={step}
+              showLine={index < PROCESS_STEPS.length - 1}
+            />
+          ))}
         </div>
 
-        {/* Bottom Call to Action */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5, delay: 0.2 }}
+          ref={ctaReveal.ref}
+          initial={false}
+          animate={{
+            opacity: ctaReveal.progress,
+            y: 36 * (1 - ctaReveal.progress),
+          }}
+          transition={{ duration: PROCESS_HEADER_ENTRANCE_S, ease: MOTION_EASE }}
           className="mt-12 sm:mt-16 pt-8 border-t border-[#12295A]/10 flex flex-col sm:flex-row items-center justify-between gap-5 text-center sm:text-left"
         >
           <div>
@@ -200,10 +230,10 @@ export const OurProcess: React.FC<OurProcessProps> = ({ onOpenQuoteModal }) => {
               Ready to start step 01 for your brand?
             </p>
             <p className="text-xs sm:text-sm text-[#161B22]/70 mt-0.5">
-              Send us your product dimensions and our team will create your custom CAD dieline.
+              Send us your product dimensions and our team will create your
+              custom CAD dieline.
             </p>
           </div>
-
           <button
             type="button"
             onClick={onOpenQuoteModal}

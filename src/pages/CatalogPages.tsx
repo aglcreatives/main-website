@@ -18,6 +18,7 @@ import {
   retailCardListImage,
 } from "../data/retail/retailCardListImage";
 import { PRODUCTS } from "../data/products";
+import { ScrollReveal, StaggerItem, StaggerReveal } from "../motion";
 
 const CatalogLoadingImage: React.FC<{
   src: string;
@@ -127,7 +128,7 @@ const CatalogHero: React.FC<{
       <div
         className={`relative mx-auto flex max-w-7xl items-end px-4 sm:px-6 lg:px-8 ${root ? "min-h-[100svh] pb-16 pt-36" : "min-h-[50svh] pb-14 pt-32"}`}
       >
-        <div className="max-w-3xl">
+        <ScrollReveal className="max-w-3xl">
           {!root && (
             <div className="mb-8">
               <Breadcrumbs ancestors={ancestors} />
@@ -152,7 +153,7 @@ const CatalogHero: React.FC<{
               Explore product categories <ArrowRight className="h-4 w-4" />
             </a>
           )}
-        </div>
+        </ScrollReveal>
       </div>
     </section>
   );
@@ -269,18 +270,18 @@ const ProgressiveCards: React.FC<{
   }, [nodes.length]);
   return (
     <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-      <div className="mb-8">
+      <ScrollReveal className="mb-8">
         <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#d86f21]">
           Explore the range
         </p>
         <h2 className="font-heading mt-2 text-4xl font-bold">{title}</h2>
-      </div>
-      <div
+      </ScrollReveal>
+      <StaggerReveal
         className={`grid gap-5 sm:grid-cols-2 lg:grid-cols-3 ${boxCategoryListing || retailCategoryListing || retailBranchListing ? "items-stretch" : ""}`}
       >
         {nodes.slice(0, visible).map((child) => (
+          <StaggerItem key={child.slug}>
           <CatalogCard
-            key={child.slug}
             node={child}
             path={catalogPath([...ancestors, child])}
             imageSrc={
@@ -302,8 +303,9 @@ const ProgressiveCards: React.FC<{
               retailBranchListing
             }
           />
+          </StaggerItem>
         ))}
-      </div>
+      </StaggerReveal>
       {visible < nodes.length && (
         <div
           ref={sentinel}
@@ -327,7 +329,7 @@ const LeafDetails: React.FC<{ node: CatalogNode }> = ({ node }) => {
     <section className="bg-white">
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         {gallery.length > 0 && (
-          <div className="mb-12">
+          <ScrollReveal className="mb-12">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#d86f21]">
               Product gallery
             </p>
@@ -383,9 +385,9 @@ const LeafDetails: React.FC<{ node: CatalogNode }> = ({ node }) => {
                 ))}
               </div>
             )}
-          </div>
+          </ScrollReveal>
         )}
-        <div className="max-w-4xl">
+        <ScrollReveal className="max-w-4xl">
           <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#d86f21]">
             Product features
           </p>
@@ -416,7 +418,8 @@ const LeafDetails: React.FC<{ node: CatalogNode }> = ({ node }) => {
               </span>
             ))}
           </div>
-          <div className="mt-14 border-t border-[#0A1930]/10 pt-12">
+          </ScrollReveal>
+          <ScrollReveal className="max-w-4xl mt-14 border-t border-[#0A1930]/10 pt-12" delay={0.06}>
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#d86f21]">
               Specifications
             </p>
@@ -443,7 +446,6 @@ const LeafDetails: React.FC<{ node: CatalogNode }> = ({ node }) => {
                 ))}
               </tbody>
             </table>
-          </div>
           <div className="mt-10 flex flex-wrap gap-3">
             {product && (
               <Link
@@ -460,7 +462,7 @@ const LeafDetails: React.FC<{ node: CatalogNode }> = ({ node }) => {
               Request a quote <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
-        </div>
+          </ScrollReveal>
       </div>
     </section>
   );

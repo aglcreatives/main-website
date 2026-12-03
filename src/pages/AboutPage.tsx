@@ -1,6 +1,8 @@
 import React from 'react';
 import { ArrowRight, Leaf, PenTool, Printer, Package, Phone, Sparkles } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { ScrollReveal, StaggerItem, StaggerReveal } from '../motion';
+import { TrevykBrandingSection } from '../components/TrevykBrandingSection';
 
 const CAPABILITIES = [
   {
@@ -31,11 +33,11 @@ export const AboutPage: React.FC = () => {
         <div className="absolute inset-0 bg-[#0A1930]/10" aria-hidden="true" />
         <div className="absolute inset-0 bg-gradient-to-r from-[#081426]/72 via-[#081426]/38 to-transparent" aria-hidden="true" />
         <div className="relative mx-auto max-w-7xl">
-          <div className="">
+          <ScrollReveal>
             <p className="inline-flex items-center gap-2 rounded-full border border-[#FF9933]/35 bg-[#FF9933]/10 px-3.5 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-[#FFB35C]"><Sparkles className="h-3.5 w-3.5" /> About AGL Creatives</p>
             <h1 className="font-heading mt-5 text-4xl font-bold leading-[1.05] sm:text-5xl lg:text-6xl">Packaging made practical, memorable and ready to move.</h1>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">AGL Creatives brings design, print and packaging together so brands can move from an idea to a well-made pack with one collaborative production partner.</p>
-          </div>
+          </ScrollReveal>
         </div>
       </section>
 
@@ -50,7 +52,7 @@ export const AboutPage: React.FC = () => {
               <p className="mt-1 text-xs font-bold text-[#0A1930]">Thoughtful material choices</p>
             </div>
           </div>
-          <div className="order-1 lg:order-2">
+          <ScrollReveal className="order-1 lg:order-2">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#2F6FED]">Who we are</p>
             <h2 className="font-heading mt-3 text-3xl font-bold text-[#0A1930] sm:text-4xl">A hands-on partner for packaging that works.</h2>
             <div className="mt-5 space-y-4 text-sm leading-relaxed text-[#161B22]/75 sm:text-base">
@@ -59,13 +61,13 @@ export const AboutPage: React.FC = () => {
               <p>Our approach stays practical and collaborative: begin with the brief, clarify the details that affect production, and guide the project through dielines, artwork, sampling and final packaging. The aim is a pack that supports your brand while making packing, presentation and delivery easier.</p>
             </div>
             <Link to="/request-quote" className="mt-7 inline-flex items-center gap-2 rounded-full bg-[#FF9933] px-5 py-3 text-sm font-bold text-[#0A1930] shadow-[0_5px_16px_rgba(255,153,51,0.3)] transition-all hover:-translate-y-0.5 hover:bg-[#FFB35C]">Discuss your project <ArrowRight className="h-4 w-4" /></Link>
-          </div>
+          </ScrollReveal>
         </div>
       </section>
 
       <section className="relative border-y border-[#12295A]/10 bg-white px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
         <div className="mx-auto max-w-7xl">
-          <div className="mx-auto max-w-3xl text-center">
+          <ScrollReveal className="mx-auto max-w-3xl text-center">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#FF9933]">What we do</p>
             <h2 className="font-heading mt-3 text-3xl font-bold text-[#0A1930] sm:text-4xl">From the first line to the final fold.</h2>
             <div className="mt-4 space-y-3 text-sm leading-relaxed text-[#161B22]/70 sm:text-base">
@@ -73,23 +75,27 @@ export const AboutPage: React.FC = () => {
               <p>We also create labels and stickers for product identity, information and promotional use. Each can be specified around the surface, print and finishing needs of the application.</p>
               <p>Beyond the primary pack, our retail and e-commerce supplies support the complete delivery experience with shipping protection, packing materials and unboxing details. Together, these solutions help brands prepare products for presentation, fulfillment and distribution from one packaging partner.</p>
             </div>
-          </div>
-          <div className="mt-12 grid gap-5 md:grid-cols-3">
+          </ScrollReveal>
+          <StaggerReveal className="mt-12 grid gap-5 md:grid-cols-3">
             {CAPABILITIES.map(({ icon: Icon, title, description, accent }) => (
-              <article key={title} className="group rounded-3xl border border-[#12295A]/10 bg-[#FAF7F2] p-7 shadow-[0_8px_26px_rgba(10,25,48,0.06)] transition-all hover:-translate-y-1 hover:shadow-[0_18px_38px_rgba(10,25,48,0.11)]">
+              <StaggerItem key={title}>
+              <article className="group rounded-3xl border border-[#12295A]/10 bg-[#FAF7F2] p-7 shadow-[0_8px_26px_rgba(10,25,48,0.06)] transition-all hover:-translate-y-1 hover:shadow-[0_18px_38px_rgba(10,25,48,0.11)]">
                 <div className={`flex h-13 w-13 items-center justify-center rounded-2xl border ${accent}`}><Icon className="h-6 w-6" /></div>
                 <h3 className="font-heading mt-6 text-2xl font-bold text-[#0A1930]">{title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-[#161B22]/70">{description}</p>
               </article>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerReveal>
         </div>
       </section>
+
+      <TrevykBrandingSection variant="about" />
 
       <section className="relative overflow-hidden bg-[#31574F] px-4 py-18 text-white sm:px-6 sm:py-22 lg:px-8">
         <img src="/images/hero/sustainable-retail-studio.png" alt="" aria-hidden="true" className="absolute inset-0 h-full w-full object-cover opacity-15" />
         <div className="absolute inset-0 bg-[#173B35]/60" aria-hidden="true" />
-        <div className="relative mx-auto grid max-w-7xl items-center gap-8 md:grid-cols-[1fr_auto]">
+        <ScrollReveal className="relative mx-auto grid max-w-7xl items-center gap-8 md:grid-cols-[1fr_auto]">
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#FFB35C]">Plan a visit or a call</p>
             <h2 className="font-heading mt-3 max-w-2xl text-3xl font-bold sm:text-4xl">Bring your packaging brief to the table.</h2>
@@ -97,9 +103,9 @@ export const AboutPage: React.FC = () => {
           </div>
           <div className="flex flex-col gap-3 sm:flex-row md:flex-col">
             <Link to="/request-quote" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#FF9933] px-5 py-3 text-sm font-bold text-[#0A1930] transition-colors hover:bg-[#FFB35C]">Request a quote <ArrowRight className="h-4 w-4" /></Link>
-            <a href="tel:+917982214262" className="inline-flex items-center justify-center gap-2 rounded-full border border-white/30 bg-white/10 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-white/20"><Phone className="h-4 w-4" /> Call our team</a>
+            <a href="tel:+918810664797" className="inline-flex items-center justify-center gap-2 rounded-full border border-white/30 bg-white/10 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-white/20"><Phone className="h-4 w-4" /> Call our team</a>
           </div>
-        </div>
+        </ScrollReveal>
       </section>
     </div>
   );

@@ -55,7 +55,7 @@ app.post('/api/inquiries/quote', async (req, res) => {
     res.status(201).json({ message: 'Quote request sent.' });
   } catch (error) {
     console.error('Quote inquiry email failed:', error);
-    res.status(503).json({ message: 'We could not send your request right now. Please call +91 7982214262.' });
+    res.status(503).json({ message: 'We could not send your request right now. Please call +91 8810664797.' });
   }
 });
 
@@ -72,7 +72,7 @@ app.post('/api/inquiries/contact', async (req, res) => {
     res.status(201).json({ message: 'Contact inquiry sent.' });
   } catch (error) {
     console.error('Contact inquiry email failed:', error);
-    res.status(503).json({ message: 'We could not send your request right now. Please call +91 7982214262.' });
+    res.status(503).json({ message: 'We could not send your request right now. Please call +91 8810664797.' });
   }
 });
 

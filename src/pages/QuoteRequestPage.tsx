@@ -13,6 +13,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import { readApiResult } from "../lib/api";
+import { ScrollReveal } from "../motion";
 
 interface QuoteFormState {
   name: string;
@@ -111,7 +112,7 @@ export const QuoteRequestPage: React.FC = () => {
           className="absolute -right-20 -top-28 h-72 w-72 rounded-full border-[40px] border-[#FF9933]/20"
           aria-hidden="true"
         />
-        <div className="relative mx-auto w-full max-w-7xl text-left">
+        <ScrollReveal className="relative mx-auto w-full max-w-7xl text-left">
           <p className="inline-flex items-center gap-2 rounded-full border border-[#FF9933]/30 bg-[#FF9933]/10 px-3.5 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-[#FFB35C]">
             <FileText className="h-4 w-4" /> Quote request
           </p>
@@ -122,10 +123,10 @@ export const QuoteRequestPage: React.FC = () => {
             Tell us what you need and our packaging team will turn your brief
             into a practical production plan and quote.
           </p>
-        </div>
+        </ScrollReveal>
       </section>
       <section className="relative mx-auto -mt-20 w-full max-w-6xl px-4 pb-18 sm:-mt-28 sm:px-6 lg:px-8 lg:pb-24">
-        <div className="overflow-hidden rounded-3xl border border-[#12295A]/10 bg-white shadow-[0_20px_55px_rgba(10,25,48,0.16)] lg:grid lg:grid-cols-[minmax(270px,0.82fr)_minmax(0,1.55fr)]">
+        <ScrollReveal className="overflow-hidden rounded-3xl border border-[#12295A]/10 bg-white shadow-[0_20px_55px_rgba(10,25,48,0.16)] lg:grid lg:grid-cols-[minmax(270px,0.82fr)_minmax(0,1.55fr)]">
           <aside
             className="relative overflow-hidden bg-[#31574F] p-7 text-white sm:p-9 lg:p-10"
             aria-label="Contact information"
@@ -155,12 +156,12 @@ export const QuoteRequestPage: React.FC = () => {
               </div>
               <div className="mt-10 space-y-5 text-sm">
                 <a
-                  href="tel:+917982214262"
+                  href="tel:+918810664797"
                   className="flex items-start gap-3 transition-opacity hover:opacity-75"
                 >
                   <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#FFB35C]" />
                   <span>
-                    <strong className="block">+91 79822 14262</strong>
+                    <strong className="block">+91 88106 64797</strong>
                     <span className="text-white/75">
                       Mon-Sat, 10 AM-6 PM IST
                     </span>
@@ -316,10 +317,10 @@ export const QuoteRequestPage: React.FC = () => {
               </form>
             )}
           </div>
-        </div>
+        </ScrollReveal>
       </section>
       <section className="relative border-t border-[#12295A]/10 bg-white px-4 py-18 sm:px-6 sm:py-22 lg:px-8">
-        <div className="mx-auto max-w-4xl">
+        <ScrollReveal className="mx-auto max-w-4xl">
           <div className="text-center">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#FF9933]">
               Helpful details
@@ -370,7 +371,7 @@ export const QuoteRequestPage: React.FC = () => {
               );
             })}
           </div>
-        </div>
+        </ScrollReveal>
       </section>
     </div>
   );

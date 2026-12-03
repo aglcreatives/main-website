@@ -9,6 +9,8 @@ import { QuoteRequestPage } from './pages/QuoteRequestPage';
 import { CatalogIndexPage, CatalogNodePage } from './pages/CatalogPages';
 import { ProductDetailPage } from './pages/ProductDetailPage';
 import { AboutPage } from './pages/AboutPage';
+import { ContactPage } from './pages/ContactPage';
+import { PageEnter } from './motion';
 
 export default function App() {
   return (
@@ -44,6 +46,7 @@ function AppContent() {
 
         {/* 5. Main Routed Content */}
         <main className={location.pathname === '/request-quote' ? 'min-h-screen' : 'min-h-[calc(100vh-300px)]'}>
+          <PageEnter>
           <Routes>
             {/* Route 1: Main Landing / Marketing Page */}
             <Route
@@ -65,9 +68,12 @@ function AppContent() {
 
             <Route path="/about" element={<AboutPage />} />
 
+            <Route path="/contact" element={<ContactPage />} />
+
             {/* Catch-all fallback */}
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
+          </PageEnter>
         </main>
 
         <Footer onOpenQuoteModal={handleOpenQuoteModal} />

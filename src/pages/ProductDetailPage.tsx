@@ -29,6 +29,7 @@ import {
   FileCheck,
   MessageSquare,
 } from "lucide-react";
+import { ProductPageSection } from "../motion/ProductPageSection";
 import {
   PRODUCTS,
   Product,
@@ -299,6 +300,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <ProductPageSection>
         {/* Breadcrumb & Navigation */}
         <div className="flex items-center justify-between gap-4 mb-6 text-xs font-mono text-[#12295A]/70">
           <div className="flex items-center gap-2 flex-wrap">
@@ -524,13 +526,14 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
             </div>
           </div>
         </div>
+        </ProductPageSection>
 
         {/* ========================================================================= */}
         {/* FULL WIDTH BOTTOM SECTIONS: DESCRIPTION, SPECS, RELATED & FAQS */}
         {/* ========================================================================= */}
         <div className="mt-16 sm:mt-24 space-y-16 sm:space-y-20 border-t border-[#0A1930]/10 pt-12 sm:pt-16">
           {/* SECTION 1: PRODUCT DESCRIPTION & STRUCTURAL ENGINEERING */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <ProductPageSection className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <div className="lg:col-span-4">
               <div className="text-xs font-mono font-bold tracking-[0.2em] text-[#FF9933] uppercase mb-2">
                 Craftsmanship &amp; Engineering
@@ -556,10 +559,10 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                 <p key={idx}>{para}</p>
               ))}
             </div>
-          </div>
+          </ProductPageSection>
 
           {/* SECTION 2: SPECIFICATIONS (GRID OF 4-6 FEATURE CARDS) */}
-          <div>
+          <ProductPageSection delay={0.06}>
             <div className="text-center max-w-2xl mx-auto mb-10">
               <div className="text-xs font-mono font-bold tracking-[0.2em] text-[#FF9933] uppercase mb-1">
                 Technical Specifications
@@ -587,10 +590,10 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                 </div>
               ))}
             </div>
-          </div>
+          </ProductPageSection>
 
           {/* SECTION 3: FREQUENTLY ASKED QUESTIONS (ACCORDION) */}
-          <div className="max-w-3xl mx-auto">
+          <ProductPageSection className="max-w-3xl mx-auto" delay={0.1}>
             <div className="text-center mb-8">
               <div className="text-xs font-mono font-bold tracking-[0.2em] text-[#FF9933] uppercase mb-1">
                 Frequently Asked Questions
@@ -645,10 +648,10 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                 );
               })}
             </div>
-          </div>
+          </ProductPageSection>
 
           {/* SECTION 4: RELATED PRODUCTS CAROUSEL / GRID */}
-          <div>
+          <ProductPageSection delay={0.14}>
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
               <div>
                 <div className="text-xs font-mono font-bold tracking-[0.2em] text-[#FF9933] uppercase mb-1">
@@ -719,7 +722,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                 </div>
               ))}
             </div>
-          </div>
+          </ProductPageSection>
         </div>
       </div>
 
